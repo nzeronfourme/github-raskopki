@@ -256,6 +256,14 @@
   "date": "2026-11-20"
  },
  {
+  "repo": "phone-harness/phone-harness",
+  "category": "ai",
+  "desc_ru": "Управление реальным телефоном из ИИ-агента: нажатия, печать, прокрутка и чтение экрана.",
+  "desc_en": "let your agent control your phone",
+  "tg_post": "https://t.me/github_raskopki/127",
+  "date": "2026-11-29"
+ },
+ {
   "repo": "ruvnet/ruflo",
   "category": "ai",
   "desc_ru": "Надстройка для Claude Code и Codex: инструменты, память, циклы и контроль для агентов.",
