@@ -624,6 +624,14 @@
   "date": "2026-11-13"
  },
  {
+  "repo": "irbis-sh/zen-desktop",
+  "category": "net",
+  "desc_ru": "Блокирует рекламу и трекеры во всех программах системы, включая трекеры вне браузера.",
+  "desc_en": "System-wide ad-blocker and privacy guard for Windows, macOS and Linux.",
+  "tg_post": "https://t.me/github_raskopki/128",
+  "date": "2026-11-29"
+ },
+ {
   "repo": "NineUPFLOW/Zephyron",
   "category": "net",
   "desc_ru": "Сортирует трафик Windows по сайтам и программам: напрямую, через обход блокировок или VPN.",
