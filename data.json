@@ -416,6 +416,14 @@
   "date": "2026-11-28"
  },
  {
+  "repo": "Red2076-arch/waifu2x-image-upscaler-windows",
+  "category": "media",
+  "desc_ru": "Увеличивает изображения нейросетью и убирает шум, ускорение через Vulkan на видеокарте.",
+  "desc_en": "Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acceleration and ncnn neural",
+  "tg_post": "https://t.me/github_raskopki/130",
+  "date": "2026-11-30"
+ },
+ {
   "repo": "storytold/photocraft",
   "category": "media",
   "desc_ru": "Редактор изображений - открытая реализация Photoshop на чистом Rust для работы офлайн.",
