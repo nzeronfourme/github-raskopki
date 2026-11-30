@@ -280,6 +280,14 @@
   "date": "2026-11-04"
  },
  {
+  "repo": "xingkongliang/skills-manager",
+  "category": "ai",
+  "desc_ru": "Управляет навыками ИИ-агентов и переносит их между редакторами кода с резервными копиями.",
+  "desc_en": "A lightweight desktop app to manage, sync, and organize AI agent skills across 50+ coding tools",
+  "tg_post": "https://t.me/github_raskopki/129",
+  "date": "2026-11-30"
+ },
+ {
   "repo": "calesthio/OpenMontage",
   "category": "media",
   "desc_ru": "Превращает ИИ-ассистента для кода в студию видеопроизводства, которой ставят задачу обычным языком.",
