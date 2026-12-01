@@ -8,7 +8,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 
 - [Windows & Desktop](#windows--desktop) (22)
 - [AI & Agents](#ai--agents) (15)
-- [Video, Audio & Graphics](#video-audio--graphics) (23)
+- [Video, Audio & Graphics](#video-audio--graphics) (24)
 - [Games & Emulators](#games--emulators) (8)
 - [Files & System](#files--system) (10)
 - [Network, Privacy & Downloads](#network-privacy--downloads) (11)
@@ -67,6 +67,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 |---|---|---|
 | [OpenMontage](https://github.com/calesthio/OpenMontage) | Agentic video production system: 12 pipelines and 100+ tools for coding agents. | [post](https://t.me/github_raskopki/74) |
 | [Handy](https://github.com/cjpais/Handy) | A free, open source, and extensible speech-to-text application that works completely offline. | [post](https://t.me/github_raskopki/89) |
+| [clipy](https://github.com/clipy-recorder/clipy) | The AI-native screen recorder. | [post](https://t.me/github_raskopki/132) |
 | [VoiceStudio](https://github.com/debpalash/VoiceStudio) | Fully local ElevenLabs alternative: voice cloning, voice design, video dubbing. | [post](https://t.me/github_raskopki/68) |
 | [fxsound-app](https://github.com/fxsound2/fxsound-app) | FxSound application and DSP source code | [post](https://t.me/github_raskopki/32) |
 | [openscreen](https://github.com/getopenscreen/openscreen) | Records your screen into polished demo videos, GPU-accelerated and watermark-free. | [post](https://t.me/github_raskopki/95) |

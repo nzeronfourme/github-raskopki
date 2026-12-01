@@ -312,6 +312,14 @@
   "date": "2026-11-12"
  },
  {
+  "repo": "clipy-recorder/clipy",
+  "category": "media",
+  "desc_ru": "Записывает экран с голосом и отдаёт агенту расшифровку, ключевые моменты и скриншоты.",
+  "desc_en": "The AI-native screen recorder.",
+  "tg_post": "https://t.me/github_raskopki/132",
+  "date": "2026-12-01"
+ },
+ {
   "repo": "debpalash/VoiceStudio",
   "category": "media",
   "desc_ru": "Локальная AI-студия озвучки, которая работает на устройстве без облака.",
