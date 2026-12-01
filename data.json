@@ -160,6 +160,14 @@
   "date": "2026-11-09"
  },
  {
+  "repo": "Tianyu199509/DeskBox",
+  "category": "windows",
+  "desc_ru": "Виджеты поверх рабочего стола Windows: папки, буфер обмена, задачи, поиск и погода.",
+  "desc_en": "A free, open-source Windows desktop organizer with native-feeling WinUI 3 widgets.",
+  "tg_post": "https://t.me/github_raskopki/131",
+  "date": "2026-12-01"
+ },
+ {
   "repo": "TranslucentTB/TranslucentTB",
   "category": "windows",
   "desc_ru": "Делает панель задач Windows 10 и 11 прозрачной или полупрозрачной.",
