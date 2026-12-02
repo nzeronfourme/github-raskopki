@@ -8,7 +8,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 
 - [Windows & Desktop](#windows--desktop) (22)
 - [AI & Agents](#ai--agents) (15)
-- [Video, Audio & Graphics](#video-audio--graphics) (24)
+- [Video, Audio & Graphics](#video-audio--graphics) (25)
 - [Games & Emulators](#games--emulators) (8)
 - [Files & System](#files--system) (10)
 - [Network, Privacy & Downloads](#network-privacy--downloads) (11)
@@ -87,6 +87,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 | [vibe](https://github.com/thewh1teagle/vibe) | Transcribe on your own! | [post](https://t.me/github_raskopki/124) |
 | [upscayl](https://github.com/upscayl/upscayl) | Upscayl - #1 Free and Open Source AI Image Upscaler for Linux, MacOS and Windows. | [post](https://t.me/github_raskopki/63) |
 | [viralcut](https://github.com/vanwild11/viralcut) | Cuts long videos and streams into vertical clips for Shorts, Reels and TikTok on macOS and Windows. | [post](https://t.me/github_raskopki/113) |
+| [video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion | [post](https://t.me/github_raskopki/133) |
 | [voice-changer](https://github.com/w-okada/voice-changer) | Realtime voice changer that swaps your voice with neural models. | [post](https://t.me/github_raskopki/82) |
 | [recordly](https://github.com/webadderallorg/recordly) | Create polished demo videos without editing skills. Mac/Windows/Linux | [post](https://t.me/github_raskopki/54) |
 

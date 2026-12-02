@@ -8,7 +8,7 @@
 
 - [Windows и рабочий стол](#windows-и-рабочий-стол) (22)
 - [ИИ и агенты](#ии-и-агенты) (15)
-- [Видео, звук и графика](#видео-звук-и-графика) (24)
+- [Видео, звук и графика](#видео-звук-и-графика) (25)
 - [Игры и эмуляторы](#игры-и-эмуляторы) (8)
 - [Файлы и система](#файлы-и-система) (10)
 - [Сеть, приватность и загрузки](#сеть-приватность-и-загрузки) (11)
@@ -87,6 +87,7 @@
 | [vibe](https://github.com/thewh1teagle/vibe) | Расшифровка аудио и видео в текст и субтитры на своём компьютере, без интернета | [пост](https://t.me/github_raskopki/124) |
 | [upscayl](https://github.com/upscayl/upscayl) | Увеличивает изображения с низким разрешением нейросетью, предугадывая детали. | [пост](https://t.me/github_raskopki/63) |
 | [viralcut](https://github.com/vanwild11/viralcut) | Нарезает длинные видео и стримы на вертикальные клипы для Shorts, Reels и TikTok. | [пост](https://t.me/github_raskopki/113) |
+| [video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | Навык для ИИ-агентов, который собирает промо-ролик продукта из скриншотов его страниц. | [пост](https://t.me/github_raskopki/133) |
 | [voice-changer](https://github.com/w-okada/voice-changer) | Изменяет голос в реальном времени с помощью нейросетевых моделей. | [пост](https://t.me/github_raskopki/82) |
 | [recordly](https://github.com/webadderallorg/recordly) | Записывает экран и собирает демо-видео во встроенном редакторе. | [пост](https://t.me/github_raskopki/54) |
 

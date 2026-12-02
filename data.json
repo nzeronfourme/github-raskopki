@@ -472,6 +472,14 @@
   "date": "2026-11-23"
  },
  {
+  "repo": "Vincentwei1021/video-shotcraft",
+  "category": "media",
+  "desc_ru": "Навык для ИИ-агентов, который собирает промо-ролик продукта из скриншотов его страниц.",
+  "desc_en": "AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion",
+  "tg_post": "https://t.me/github_raskopki/133",
+  "date": "2026-12-02"
+ },
+ {
   "repo": "w-okada/voice-changer",
   "category": "media",
   "desc_ru": "Изменяет голос в реальном времени с помощью нейросетевых моделей.",
