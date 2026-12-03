@@ -376,6 +376,14 @@
   "date": "2026-11-26"
  },
  {
+  "repo": "hypit-ai/hypit",
+  "category": "media",
+  "desc_ru": "Собирает видео силами ИИ-агента: клонирует ролик и меняет ведущего, хук или товар.",
+  "desc_en": "Clone any viral video with AI agents.",
+  "tg_post": "https://t.me/github_raskopki/136",
+  "date": "2026-12-03"
+ },
+ {
   "repo": "kde/krita",
   "category": "media",
   "desc_ru": "Программа для цифровой живописи: кисти, слои, анимация и работа с большими холстами.",
