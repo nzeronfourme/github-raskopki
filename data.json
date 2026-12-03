@@ -48,6 +48,14 @@
   "date": "2026-10-29"
  },
  {
+  "repo": "ersinkoc/phonebox",
+  "category": "windows",
+  "desc_ru": "Старый Android-телефон как панель мониторинга и управления компьютером.",
+  "desc_en": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS.",
+  "tg_post": "https://t.me/github_raskopki/135",
+  "date": "2026-12-03"
+ },
+ {
   "repo": "eythaann/Seelen-UI",
   "category": "windows",
   "desc_ru": "Заменяет рабочее окружение Windows на собственное: панель задач, меню Пуск и виджеты.",

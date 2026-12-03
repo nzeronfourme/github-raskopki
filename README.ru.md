@@ -6,7 +6,7 @@
 
 ## Содержание
 
-- [Windows и рабочий стол](#windows-и-рабочий-стол) (22)
+- [Windows и рабочий стол](#windows-и-рабочий-стол) (23)
 - [ИИ и агенты](#ии-и-агенты) (15)
 - [Видео, звук и графика](#видео-звук-и-графика) (26)
 - [Игры и эмуляторы](#игры-и-эмуляторы) (8)
@@ -24,6 +24,7 @@
 | [FluentCleaner](https://github.com/builtbybel/FluentCleaner) | Утилита для очистки Windows от кэша, временных файлов и логов приложений на WinUI 3. | [пост](https://t.me/github_raskopki/107) |
 | [OpenRGB](https://github.com/CalcProgrammer1/OpenRGB) | Управляет RGB-подсветкой компьютера из одного приложения без утилит производителей. | [пост](https://t.me/github_raskopki/64) |
 | [winutil](https://github.com/ChrisTitusTech/winutil) | Набор скриптов для Windows: установка программ, твики, исправления и обновления. | [пост](https://t.me/github_raskopki/60) |
+| [phonebox](https://github.com/ersinkoc/phonebox) | Старый Android-телефон как панель мониторинга и управления компьютером. | [пост](https://t.me/github_raskopki/135) |
 | [Seelen-UI](https://github.com/eythaann/Seelen-UI) | Заменяет рабочее окружение Windows на собственное: панель задач, меню Пуск и виджеты. | [пост](https://t.me/github_raskopki/58) |
 | [Flow.Launcher](https://github.com/Flow-Launcher/Flow.Launcher) | Быстрый поиск файлов и запуск приложений для Windows с плагинами от сообщества. | [пост](https://t.me/github_raskopki/61) |
 | [optimizer](https://github.com/hellzerg/optimizer) | Настраивает Windows с упором на приватность и безопасность после чистой установки. | [пост](https://t.me/github_raskopki/62) |
