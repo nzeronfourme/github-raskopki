@@ -296,6 +296,14 @@
   "date": "2026-11-04"
  },
  {
+  "repo": "wangzan101/Mika",
+  "category": "ai",
+  "desc_ru": "Агент для Android: выполняет задачи в приложениях и браузере на фоновом экране.",
+  "desc_en": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
+  "tg_post": "https://t.me/github_raskopki/137",
+  "date": "2026-12-04"
+ },
+ {
   "repo": "xingkongliang/skills-manager",
   "category": "ai",
   "desc_ru": "Управляет навыками ИИ-агентов и переносит их между редакторами кода с резервными копиями.",

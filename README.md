@@ -7,7 +7,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 ## Contents
 
 - [Windows & Desktop](#windows--desktop) (23)
-- [AI & Agents](#ai--agents) (15)
+- [AI & Agents](#ai--agents) (16)
 - [Video, Audio & Graphics](#video-audio--graphics) (27)
 - [Games & Emulators](#games--emulators) (8)
 - [Files & System](#files--system) (10)
@@ -60,6 +60,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 | [phone-harness](https://github.com/phone-harness/phone-harness) | let your agent control your phone | [post](https://t.me/github_raskopki/127) |
 | [ruflo](https://github.com/ruvnet/ruflo) | Agent harness for Claude Code and Codex: tools, memory, loops and control. | [post](https://t.me/github_raskopki/36) |
 | [craft-anything](https://github.com/storytold/craft-anything) | Craft Anything: understand how any software works, and craft your own. | [post](https://t.me/github_raskopki/73) |
+| [Mika](https://github.com/wangzan101/Mika) | An on-device AI agent for Android that operates apps and the web to get things done for you. | [post](https://t.me/github_raskopki/137) |
 | [skills-manager](https://github.com/xingkongliang/skills-manager) | A lightweight desktop app to manage, sync, and organize AI agent skills across 50+ coding tools | [post](https://t.me/github_raskopki/129) |
 
 ## Video, Audio & Graphics
