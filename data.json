@@ -120,6 +120,14 @@
   "date": "2026-11-16"
  },
  {
+  "repo": "qianyiai/KuroCat",
+  "category": "windows",
+  "desc_ru": "Настольный питомец: кот печатает вместе с клавиатурой и закрывает глаза при вводе пароля.",
+  "desc_en": "KuroCat (唯一官网 kurocat.org) — Free open-source 3D/2D desktop typing cat & AI companion (Bongo Cat alternative",
+  "tg_post": "https://t.me/github_raskopki/138",
+  "date": "2026-12-04"
+ },
+ {
   "repo": "QL-Win/QuickLook",
   "category": "windows",
   "desc_ru": "Добавляет в Windows мгновенный предпросмотр файлов по пробелу, как Quick Look в macOS.",

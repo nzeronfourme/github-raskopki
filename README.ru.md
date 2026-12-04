@@ -6,7 +6,7 @@
 
 ## Содержание
 
-- [Windows и рабочий стол](#windows-и-рабочий-стол) (23)
+- [Windows и рабочий стол](#windows-и-рабочий-стол) (24)
 - [ИИ и агенты](#ии-и-агенты) (16)
 - [Видео, звук и графика](#видео-звук-и-графика) (27)
 - [Игры и эмуляторы](#игры-и-эмуляторы) (8)
@@ -33,6 +33,7 @@
 | [Wireless-Device-Battery-Monitor](https://github.com/krisgfx9/Wireless-Device-Battery-Monitor) | Показывает заряд беспроводной мыши, клавиатуры, гарнитуры и геймпада в трее Windows. | [пост](https://t.me/github_raskopki/108) |
 | [Winhance](https://github.com/memstechtips/Winhance) | Инструмент для очистки и настройки Windows 10 и 11. | [пост](https://t.me/github_raskopki/56) |
 | [pcx](https://github.com/nzeronfourme/pcx) | Скилл для Windows 10 и 11: обследует систему в режиме чтения и применяет только выбранные правки. | [пост](https://t.me/github_raskopki/98) |
+| [KuroCat](https://github.com/qianyiai/KuroCat) | Настольный питомец: кот печатает вместе с клавиатурой и закрывает глаза при вводе пароля. | [пост](https://t.me/github_raskopki/138) |
 | [QuickLook](https://github.com/QL-Win/QuickLook) | Добавляет в Windows мгновенный предпросмотр файлов по пробелу, как Quick Look в macOS. | [пост](https://t.me/github_raskopki/87) |
 | [windhawk](https://github.com/ramensoftware/windhawk) | Маркетплейс модов для Windows-программ: меняют поведение и вид приложений без правки кода. | [пост](https://t.me/github_raskopki/31) |
 | [apkstart](https://github.com/RoutineMiku/apkstart) | Ставит APK в Windows двойным кликом и запускает Android-приложения как обычные программы. | [пост](https://t.me/github_raskopki/103) |

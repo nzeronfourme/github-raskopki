@@ -6,7 +6,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 
 ## Contents
 
-- [Windows & Desktop](#windows--desktop) (23)
+- [Windows & Desktop](#windows--desktop) (24)
 - [AI & Agents](#ai--agents) (16)
 - [Video, Audio & Graphics](#video-audio--graphics) (27)
 - [Games & Emulators](#games--emulators) (8)
@@ -33,6 +33,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 | [Wireless-Device-Battery-Monitor](https://github.com/krisgfx9/Wireless-Device-Battery-Monitor) | Windows tray battery monitor for wireless mice, keyboards and headsets. | [post](https://t.me/github_raskopki/108) |
 | [Winhance](https://github.com/memstechtips/Winhance) | Application designed to optimize, customize and enhance your Windows experience. | [post](https://t.me/github_raskopki/56) |
 | [pcx](https://github.com/nzeronfourme/pcx) | Windows 10/11 optimizer for AI coding agents: one scan, one table, only chosen fixes. | [post](https://t.me/github_raskopki/98) |
+| [KuroCat](https://github.com/qianyiai/KuroCat) | KuroCat (唯一官网 kurocat.org) — Free open-source 3D/2D desktop typing cat & AI companion (Bongo Cat alternative | [post](https://t.me/github_raskopki/138) |
 | [QuickLook](https://github.com/QL-Win/QuickLook) | Bring macOS “Quick Look” feature to Windows | [post](https://t.me/github_raskopki/87) |
 | [windhawk](https://github.com/ramensoftware/windhawk) | Marketplace of mods for Windows programs: they change how apps behave and look without touching their code. | [post](https://t.me/github_raskopki/31) |
 | [apkstart](https://github.com/RoutineMiku/apkstart) | Windows runner for Android apps: double-click an APK, apps open as separate windows. | [post](https://t.me/github_raskopki/103) |
