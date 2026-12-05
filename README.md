@@ -13,6 +13,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 - [Files & System](#files--system) (10)
 - [Network, Privacy & Downloads](#network-privacy--downloads) (11)
 - [Productivity & Documents](#productivity--documents) (7)
+- [Other](#other) (1)
 
 ## Windows & Desktop
 
@@ -152,3 +153,9 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 | [ppt-master](https://github.com/hugohe3/ppt-master) | Turns documents and topics into native, editable PowerPoint decks. | [post](https://t.me/github_raskopki/46) |
 | [pot-desktop](https://github.com/pot-app/pot-desktop) | Cross-platform text translation and OCR tool for Windows, macOS and Linux. | [post](https://t.me/github_raskopki/94) |
 | [MROffice](https://github.com/XinaTian/MROffice) | Open-source browser editors for documents, spreadsheets, presentations and PDF, with an AI copilot. | [post](https://t.me/github_raskopki/125) |
+
+## Other
+
+| App | Description | Post |
+|---|---|---|
+| [komi-store](https://github.com/komi-store/komi-store) | 🩵 A free, open-source app store for developers' releases on GitHub, Codeberg & Forgejo | [post](https://t.me/github_raskopki/140) |

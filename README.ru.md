@@ -13,6 +13,7 @@
 - [Файлы и система](#файлы-и-система) (10)
 - [Сеть, приватность и загрузки](#сеть-приватность-и-загрузки) (11)
 - [Продуктивность и документы](#продуктивность-и-документы) (7)
+- [Прочее](#прочее) (1)
 
 ## Windows и рабочий стол
 
@@ -152,3 +153,9 @@
 | [ppt-master](https://github.com/hugohe3/ppt-master) | Собирает редактируемый PPTX из PDF, DOCX и веб-страниц для доработки в PowerPoint. | [пост](https://t.me/github_raskopki/46) |
 | [pot-desktop](https://github.com/pot-app/pot-desktop) | Переводит выделенный текст и распознаёт надписи на скриншотах на Windows, macOS и Linux. | [пост](https://t.me/github_raskopki/94) |
 | [MROffice](https://github.com/XinaTian/MROffice) | Редакторы документов, таблиц, презентаций и PDF с ИИ, который правит файл на месте. | [пост](https://t.me/github_raskopki/125) |
+
+## Прочее
+
+| Приложение | Описание | Пост |
+|---|---|---|
+| [komi-store](https://github.com/komi-store/komi-store) | Каталог релизов с GitHub, Codeberg и Forgejo для поиска и установки программ. | [пост](https://t.me/github_raskopki/140) |

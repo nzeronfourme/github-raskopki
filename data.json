@@ -830,5 +830,13 @@
   "desc_en": "Open-source browser editors for documents, spreadsheets, presentations and PDF, with an AI copilot.",
   "tg_post": "https://t.me/github_raskopki/125",
   "date": "2026-11-28"
+ },
+ {
+  "repo": "komi-store/komi-store",
+  "category": "other",
+  "desc_ru": "Каталог релизов с GitHub, Codeberg и Forgejo для поиска и установки программ.",
+  "desc_en": "🩵 A free, open-source app store for developers' releases on GitHub, Codeberg & Forgejo",
+  "tg_post": "https://t.me/github_raskopki/140",
+  "date": "2026-12-05"
  }
 ]
