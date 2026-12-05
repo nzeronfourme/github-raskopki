@@ -8,7 +8,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 
 - [Windows & Desktop](#windows--desktop) (24)
 - [AI & Agents](#ai--agents) (16)
-- [Video, Audio & Graphics](#video-audio--graphics) (27)
+- [Video, Audio & Graphics](#video-audio--graphics) (28)
 - [Games & Emulators](#games--emulators) (8)
 - [Files & System](#files--system) (10)
 - [Network, Privacy & Downloads](#network-privacy--downloads) (11)
@@ -95,6 +95,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 | [video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion | [post](https://t.me/github_raskopki/133) |
 | [voice-changer](https://github.com/w-okada/voice-changer) | Realtime voice changer that swaps your voice with neural models. | [post](https://t.me/github_raskopki/82) |
 | [recordly](https://github.com/webadderallorg/recordly) | Create polished demo videos without editing skills. Mac/Windows/Linux | [post](https://t.me/github_raskopki/54) |
+| [autoclip](https://github.com/zhouxiaoka/autoclip) | AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. | [post](https://t.me/github_raskopki/139) |
 
 ## Games & Emulators
 

@@ -536,6 +536,14 @@
   "date": "2026-10-26"
  },
  {
+  "repo": "zhouxiaoka/autoclip",
+  "category": "media",
+  "desc_ru": "Инструмент для нарезки длинных видео и трансляций в короткие клипы с субтитрами.",
+  "desc_en": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions.",
+  "tg_post": "https://t.me/github_raskopki/139",
+  "date": "2026-12-05"
+ },
+ {
   "repo": "beeradmoore/dlss-swapper",
   "category": "games",
   "desc_ru": "Инструмент для обновления версий DLSS, FSR и XeSS в играх без ожидания патча от разработчиков.",
