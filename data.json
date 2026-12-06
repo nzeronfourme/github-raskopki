@@ -712,6 +712,14 @@
   "date": "2026-11-13"
  },
  {
+  "repo": "InukaAsith/TwinDesk",
+  "category": "net",
+  "desc_ru": "Связывает компьютеры и телефоны в один рабочий стол: общие экраны, мышь, файлы и буфер.",
+  "desc_en": "All your computers and your phone/iPhone, working as one desk.",
+  "tg_post": "https://t.me/github_raskopki/141",
+  "date": "2026-12-06"
+ },
+ {
   "repo": "irbis-sh/zen-desktop",
   "category": "net",
   "desc_ru": "Блокирует рекламу и трекеры во всех программах системы, включая трекеры вне браузера.",
