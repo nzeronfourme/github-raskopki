@@ -7,7 +7,7 @@
 ## Содержание
 
 - [Windows и рабочий стол](#windows-и-рабочий-стол) (24)
-- [ИИ и агенты](#ии-и-агенты) (16)
+- [ИИ и агенты](#ии-и-агенты) (17)
 - [Видео, звук и графика](#видео-звук-и-графика) (28)
 - [Игры и эмуляторы](#игры-и-эмуляторы) (8)
 - [Файлы и система](#файлы-и-система) (10)
@@ -56,6 +56,7 @@
 | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | Навыки для Claude Code: 84 навыка, 15 слэш-команд и 681 разобранный отчёт HackerOne. | [пост](https://t.me/github_raskopki/115) |
 | [rust-anything](https://github.com/erkamyaman/rust-anything) | Переписывает приложение на Rust по частям, сверяя каждый кусок с записью поведения оригинала. | [пост](https://t.me/github_raskopki/112) |
 | [elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | Плагин для Claude Code и Codex, который помогает проектировать софт вместе с ИИ-агентами. | [пост](https://t.me/github_raskopki/88) |
+| [poki](https://github.com/JosssphZhou/poki) | Агент выполняет задачи в приложениях iPhone: читает экран, нажимает и печатает за вас. | [пост](https://t.me/github_raskopki/142) |
 | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | Набор из 177 научных навыков для ИИ-агентов. | [пост](https://t.me/github_raskopki/39) |
 | [rea](https://github.com/morluto/rea) | Связка кодового агента с инструментами реверс-инжиниринга бинарников и приложений. | [пост](https://t.me/github_raskopki/33) |
 | [last30days-skill](https://github.com/mvanhorn/last30days-skill) | Навык для ИИ-агентов: ищет свежие публикации по теме в Reddit, X, YouTube и Hacker News. | [пост](https://t.me/github_raskopki/106) |

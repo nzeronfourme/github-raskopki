@@ -256,6 +256,14 @@
   "date": "2026-11-12"
  },
  {
+  "repo": "JosssphZhou/poki",
+  "category": "ai",
+  "desc_ru": "Агент выполняет задачи в приложениях iPhone: читает экран, нажимает и печатает за вас.",
+  "desc_en": "Poki uses your iPhone like you do.",
+  "tg_post": "https://t.me/github_raskopki/142",
+  "date": "2026-12-06"
+ },
+ {
   "repo": "K-Dense-AI/scientific-agent-skills",
   "category": "ai",
   "desc_ru": "Набор из 177 научных навыков для ИИ-агентов.",

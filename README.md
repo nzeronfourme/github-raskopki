@@ -7,7 +7,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 ## Contents
 
 - [Windows & Desktop](#windows--desktop) (24)
-- [AI & Agents](#ai--agents) (16)
+- [AI & Agents](#ai--agents) (17)
 - [Video, Audio & Graphics](#video-audio--graphics) (28)
 - [Games & Emulators](#games--emulators) (8)
 - [Files & System](#files--system) (10)
@@ -56,6 +56,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | Claude Code skill bundle for bug hunting: 84 skills, 681 HackerOne reports. | [post](https://t.me/github_raskopki/115) |
 | [rust-anything](https://github.com/erkamyaman/rust-anything) | Rewrites an app in Rust piece by piece, checked against the original's recorded behavior. | [post](https://t.me/github_raskopki/112) |
 | [elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | Open-source plugin for designing and reviewing software with agents | [post](https://t.me/github_raskopki/88) |
+| [poki](https://github.com/JosssphZhou/poki) | Poki uses your iPhone like you do. | [post](https://t.me/github_raskopki/142) |
 | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 177 scientific skills that turn any AI agent into an AI scientist. | [post](https://t.me/github_raskopki/39) |
 | [rea](https://github.com/morluto/rea) | Reverse engineer anything with agents, from app behavior down to native binaries. | [post](https://t.me/github_raskopki/33) |
 | [last30days-skill](https://github.com/mvanhorn/last30days-skill) | Agent skill that researches a topic across Reddit, X, YouTube, HN and the web. | [post](https://t.me/github_raskopki/106) |
