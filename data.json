@@ -854,5 +854,13 @@
   "desc_en": "🩵 A free, open-source app store for developers' releases on GitHub, Codeberg & Forgejo",
   "tg_post": "https://t.me/github_raskopki/140",
   "date": "2026-12-05"
+ },
+ {
+  "repo": "OpenSelena/libreget",
+  "category": "other",
+  "desc_ru": "Менеджер загрузок и комбайн для медиа на Windows, macOS и Linux.",
+  "desc_en": "Open-source download manager & offline media toolbox for YouTube, music, social media, learning platforms &",
+  "tg_post": "https://t.me/github_raskopki/143",
+  "date": "2026-12-07"
  }
 ]
