@@ -320,6 +320,14 @@
   "date": "2026-12-04"
  },
  {
+  "repo": "wrong-nebula/forma",
+  "category": "ai",
+  "desc_ru": "Движок для ИИ-агентов: строит твёрдотельные 3D-модели по описанию и отдаёт в CAD и glb.",
+  "desc_en": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents",
+  "tg_post": "https://t.me/github_raskopki/144",
+  "date": "2026-12-07"
+ },
+ {
   "repo": "xingkongliang/skills-manager",
   "category": "ai",
   "desc_ru": "Управляет навыками ИИ-агентов и переносит их между редакторами кода с резервными копиями.",
