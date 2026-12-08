@@ -312,6 +312,14 @@
   "date": "2026-11-04"
  },
  {
+  "repo": "unslothai/unsloth",
+  "category": "ai",
+  "desc_ru": "Запуск и дообучение нейросетей на своём компьютере без облака.",
+  "desc_en": "Local UI to run and train LLMs and diffusion models.",
+  "tg_post": "https://t.me/github_raskopki/146",
+  "date": "2026-12-08"
+ },
+ {
   "repo": "wangzan101/Mika",
   "category": "ai",
   "desc_ru": "Агент для Android: выполняет задачи в приложениях и браузере на фоновом экране.",
