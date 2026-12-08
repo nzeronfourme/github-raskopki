@@ -13,7 +13,7 @@
 - [Файлы и система](#файлы-и-система) (10)
 - [Сеть, приватность и загрузки](#сеть-приватность-и-загрузки) (12)
 - [Продуктивность и документы](#продуктивность-и-документы) (7)
-- [Прочее](#прочее) (2)
+- [Прочее](#прочее) (3)
 
 ## Windows и рабочий стол
 
@@ -161,5 +161,6 @@
 
 | Приложение | Описание | Пост |
 |---|---|---|
+| [live2d-studio](https://github.com/dijia9723/live2d-studio) | Студия ИИ-компаньонов на Live2D для Windows. | [пост](https://t.me/github_raskopki/145) |
 | [komi-store](https://github.com/komi-store/komi-store) | Каталог релизов с GitHub, Codeberg и Forgejo для поиска и установки программ. | [пост](https://t.me/github_raskopki/140) |
 | [libreget](https://github.com/OpenSelena/libreget) | Менеджер загрузок и комбайн для медиа на Windows, macOS и Linux. | [пост](https://t.me/github_raskopki/143) |

@@ -13,7 +13,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 - [Files & System](#files--system) (10)
 - [Network, Privacy & Downloads](#network-privacy--downloads) (12)
 - [Productivity & Documents](#productivity--documents) (7)
-- [Other](#other) (2)
+- [Other](#other) (3)
 
 ## Windows & Desktop
 
@@ -161,5 +161,6 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 
 | App | Description | Post |
 |---|---|---|
+| [live2d-studio](https://github.com/dijia9723/live2d-studio) | golang版本的 live2d 的工作台，支持自定义背景，特效，自定义截图 | [post](https://t.me/github_raskopki/145) |
 | [komi-store](https://github.com/komi-store/komi-store) | 🩵 A free, open-source app store for developers' releases on GitHub, Codeberg & Forgejo | [post](https://t.me/github_raskopki/140) |
 | [libreget](https://github.com/OpenSelena/libreget) | Open-source download manager & offline media toolbox for YouTube, music, social media, learning platforms & | [post](https://t.me/github_raskopki/143) |

@@ -856,6 +856,14 @@
   "date": "2026-11-28"
  },
  {
+  "repo": "dijia9723/live2d-studio",
+  "category": "other",
+  "desc_ru": "Студия ИИ-компаньонов на Live2D для Windows.",
+  "desc_en": "golang版本的 live2d 的工作台，支持自定义背景，特效，自定义截图",
+  "tg_post": "https://t.me/github_raskopki/145",
+  "date": "2026-12-08"
+ },
+ {
   "repo": "komi-store/komi-store",
   "category": "other",
   "desc_ru": "Каталог релизов с GitHub, Codeberg и Forgejo для поиска и установки программ.",
