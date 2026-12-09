@@ -816,6 +816,14 @@
   "date": "2026-10-25"
  },
  {
+  "repo": "ZiChuanLan/freebie-radar",
+  "category": "net",
+  "desc_ru": "Собирает скидки, раздачи и новости с десятков сайтов и шлёт отобранное в Telegram.",
+  "desc_en": "白嫖与资讯资源聚合雷达：100+个源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离抽奖/试用/推广 + Telegram 即时推送",
+  "tg_post": "https://t.me/github_raskopki/148",
+  "date": "2026-12-09"
+ },
+ {
   "repo": "CzzzzzzJ/mdldm-maitian",
   "category": "docs",
   "desc_ru": "Публикует одно видео на семи площадках и собирает статистику на одном экране.",
