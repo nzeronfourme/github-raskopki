@@ -200,6 +200,14 @@
   "date": "2026-11-18"
  },
  {
+  "repo": "amosblomqvist/learnharness",
+  "category": "ai",
+  "desc_ru": "ИИ-агент ведёт обучение шагами от текущего уровня до цели и сохраняет знания в графе.",
+  "desc_en": "Agent harness for learning difficult things.",
+  "tg_post": "https://t.me/github_raskopki/147",
+  "date": "2026-12-09"
+ },
+ {
   "repo": "anomalyco/opencode",
   "category": "ai",
   "desc_ru": "Открытый ИИ-агент для программирования: живёт в терминале, пишет и разбирает код.",

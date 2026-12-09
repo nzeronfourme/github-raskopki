@@ -7,7 +7,7 @@
 ## Содержание
 
 - [Windows и рабочий стол](#windows-и-рабочий-стол) (24)
-- [ИИ и агенты](#ии-и-агенты) (19)
+- [ИИ и агенты](#ии-и-агенты) (20)
 - [Видео, звук и графика](#видео-звук-и-графика) (28)
 - [Игры и эмуляторы](#игры-и-эмуляторы) (8)
 - [Файлы и система](#файлы-и-система) (10)
@@ -49,6 +49,7 @@
 | Приложение | Описание | Пост |
 |---|---|---|
 | [agent-skills](https://github.com/addyosmani/agent-skills) | Набор из 25 навыков для ИИ-агентов, которые ведут разработку от постановки задачи до выпуска. | [пост](https://t.me/github_raskopki/101) |
+| [learnharness](https://github.com/amosblomqvist/learnharness) | ИИ-агент ведёт обучение шагами от текущего уровня до цели и сохраняет знания в графе. | [пост](https://t.me/github_raskopki/147) |
 | [opencode](https://github.com/anomalyco/opencode) | Открытый ИИ-агент для программирования: живёт в терминале, пишет и разбирает код. | [пост](https://t.me/github_raskopki/44) |
 | [knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) | Набор из 11 плагинов, которые превращают Claude в специалиста под роль, команду и компанию. | [пост](https://t.me/github_raskopki/57) |
 | [security-audit-skill](https://github.com/cloudflare/security-audit-skill) | Превращает coding-агента в аудитора безопасности и ведет проверку в шесть фаз. | [пост](https://t.me/github_raskopki/86) |

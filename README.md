@@ -7,7 +7,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 ## Contents
 
 - [Windows & Desktop](#windows--desktop) (24)
-- [AI & Agents](#ai--agents) (19)
+- [AI & Agents](#ai--agents) (20)
 - [Video, Audio & Graphics](#video-audio--graphics) (28)
 - [Games & Emulators](#games--emulators) (8)
 - [Files & System](#files--system) (10)
@@ -49,6 +49,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 | App | Description | Post |
 |---|---|---|
 | [agent-skills](https://github.com/addyosmani/agent-skills) | Production-grade engineering skills for AI coding agents. | [post](https://t.me/github_raskopki/101) |
+| [learnharness](https://github.com/amosblomqvist/learnharness) | Agent harness for learning difficult things. | [post](https://t.me/github_raskopki/147) |
 | [opencode](https://github.com/anomalyco/opencode) | The open source coding agent. | [post](https://t.me/github_raskopki/44) |
 | [knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) | Plugins for knowledge workers to use in Claude Cowork. | [post](https://t.me/github_raskopki/57) |
 | [security-audit-skill](https://github.com/cloudflare/security-audit-skill) | Coding-agent skill for multi-phase security audits with verified findings. | [post](https://t.me/github_raskopki/86) |
