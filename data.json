@@ -112,6 +112,14 @@
   "date": "2026-10-27"
  },
  {
+  "repo": "mxhm11cr/WSM",
+  "category": "windows",
+  "desc_ru": "Запускает приложения macOS в отдельных окнах на рабочем столе Windows через виртуализацию.",
+  "desc_en": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+  "tg_post": "https://t.me/github_raskopki/149",
+  "date": "2026-12-10"
+ },
+ {
   "repo": "nzeronfourme/pcx",
   "category": "windows",
   "desc_ru": "Скилл для Windows 10 и 11: обследует систему в режиме чтения и применяет только выбранные правки.",

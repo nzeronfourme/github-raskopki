@@ -6,7 +6,7 @@
 
 ## Содержание
 
-- [Windows и рабочий стол](#windows-и-рабочий-стол) (24)
+- [Windows и рабочий стол](#windows-и-рабочий-стол) (25)
 - [ИИ и агенты](#ии-и-агенты) (20)
 - [Видео, звук и графика](#видео-звук-и-графика) (28)
 - [Игры и эмуляторы](#игры-и-эмуляторы) (8)
@@ -33,6 +33,7 @@
 | [kando](https://github.com/kando-menu/kando) | Круговое меню для рабочего стола: команды и инструменты по жесту мыши. | [пост](https://t.me/github_raskopki/59) |
 | [Wireless-Device-Battery-Monitor](https://github.com/krisgfx9/Wireless-Device-Battery-Monitor) | Показывает заряд беспроводной мыши, клавиатуры, гарнитуры и геймпада в трее Windows. | [пост](https://t.me/github_raskopki/108) |
 | [Winhance](https://github.com/memstechtips/Winhance) | Инструмент для очистки и настройки Windows 10 и 11. | [пост](https://t.me/github_raskopki/56) |
+| [WSM](https://github.com/mxhm11cr/WSM) | Запускает приложения macOS в отдельных окнах на рабочем столе Windows через виртуализацию. | [пост](https://t.me/github_raskopki/149) |
 | [pcx](https://github.com/nzeronfourme/pcx) | Скилл для Windows 10 и 11: обследует систему в режиме чтения и применяет только выбранные правки. | [пост](https://t.me/github_raskopki/98) |
 | [KuroCat](https://github.com/qianyiai/KuroCat) | Настольный питомец: кот печатает вместе с клавиатурой и закрывает глаза при вводе пароля. | [пост](https://t.me/github_raskopki/138) |
 | [QuickLook](https://github.com/QL-Win/QuickLook) | Добавляет в Windows мгновенный предпросмотр файлов по пробелу, как Quick Look в macOS. | [пост](https://t.me/github_raskopki/87) |
