@@ -680,6 +680,14 @@
   "date": "2026-10-24"
  },
  {
+  "repo": "Koimsurai/Arke",
+  "category": "files",
+  "desc_ru": "Файловый менеджер для Windows с индексным поиском, вкладками и двумя панелями.",
+  "desc_en": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+  "tg_post": "https://t.me/github_raskopki/150",
+  "date": "2026-12-10"
+ },
+ {
   "repo": "krezio/roomy",
   "category": "files",
   "desc_ru": "Показывает, чем занят диск, и удаляет безопасный мусор по одному клику, объясняя каждый файл.",
