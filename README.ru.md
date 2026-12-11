@@ -11,7 +11,7 @@
 - [Видео, звук и графика](#видео-звук-и-графика) (28)
 - [Игры и эмуляторы](#игры-и-эмуляторы) (8)
 - [Файлы и система](#файлы-и-система) (11)
-- [Сеть, приватность и загрузки](#сеть-приватность-и-загрузки) (13)
+- [Сеть, приватность и загрузки](#сеть-приватность-и-загрузки) (14)
 - [Продуктивность и документы](#продуктивность-и-документы) (7)
 - [Прочее](#прочее) (3)
 
@@ -141,6 +141,7 @@
 | [cobalt](https://github.com/imputnet/cobalt) | Веб-сервис для скачивания видео и аудио без рекламы, трекеров и подписок. | [пост](https://t.me/github_raskopki/90) |
 | [TwinDesk](https://github.com/InukaAsith/TwinDesk) | Связывает компьютеры и телефоны в один рабочий стол: общие экраны, мышь, файлы и буфер. | [пост](https://t.me/github_raskopki/141) |
 | [zen-desktop](https://github.com/irbis-sh/zen-desktop) | Блокирует рекламу и трекеры во всех программах системы, включая трекеры вне браузера. | [пост](https://t.me/github_raskopki/128) |
+| [crossdesk](https://github.com/kunkundi/crossdesk) | Подключается к удалённому компьютеру с рабочего стола, телефона, браузера или терминала. | [пост](https://t.me/github_raskopki/151) |
 | [Zephyron](https://github.com/NineUPFLOW/Zephyron) | Сортирует трафик Windows по сайтам и программам: напрямую, через обход блокировок или VPN. | [пост](https://t.me/github_raskopki/105) |
 | [tg-collab](https://github.com/nzeronfourme/tg-collab) | Локальная программа для поиска партнёров в Telegram: подписчики, ранжирование и черновики. | [пост](https://t.me/github_raskopki/114) |
 | [yoinks](https://github.com/pablostanley/yoinks) | Качает видео с YouTube, X, Instagram, TikTok и ещё 1800 сайтов из терминала. | [пост](https://t.me/github_raskopki/81) |

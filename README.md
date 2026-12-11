@@ -11,7 +11,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 - [Video, Audio & Graphics](#video-audio--graphics) (28)
 - [Games & Emulators](#games--emulators) (8)
 - [Files & System](#files--system) (11)
-- [Network, Privacy & Downloads](#network-privacy--downloads) (13)
+- [Network, Privacy & Downloads](#network-privacy--downloads) (14)
 - [Productivity & Documents](#productivity--documents) (7)
 - [Other](#other) (3)
 
@@ -141,6 +141,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 | [cobalt](https://github.com/imputnet/cobalt) | best way to save what you love | [post](https://t.me/github_raskopki/90) |
 | [TwinDesk](https://github.com/InukaAsith/TwinDesk) | All your computers and your phone/iPhone, working as one desk. | [post](https://t.me/github_raskopki/141) |
 | [zen-desktop](https://github.com/irbis-sh/zen-desktop) | System-wide ad-blocker and privacy guard for Windows, macOS and Linux. | [post](https://t.me/github_raskopki/128) |
+| [crossdesk](https://github.com/kunkundi/crossdesk) | A lightweight, cross-platform remote desktop software with support for Web Client access \| 一款支持 Web | [post](https://t.me/github_raskopki/151) |
 | [Zephyron](https://github.com/NineUPFLOW/Zephyron) | Traffic router for Windows: bypasses blocks for YouTube, Discord and Telegram, plus its own VPN. | [post](https://t.me/github_raskopki/105) |
 | [tg-collab](https://github.com/nzeronfourme/tg-collab) | Local-first tool for finding Telegram collab partners: discovery, ranking, drafts. | [post](https://t.me/github_raskopki/114) |
 | [yoinks](https://github.com/pablostanley/yoinks) | yoink any video from your terminal. no shady ads. | [post](https://t.me/github_raskopki/81) |
