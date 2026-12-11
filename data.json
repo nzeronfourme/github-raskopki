@@ -272,6 +272,14 @@
   "date": "2026-11-12"
  },
  {
+  "repo": "heydamir/unslop",
+  "category": "ai",
+  "desc_ru": "Навык для кодинг-агентов: переделывает сгенерированные ИИ интерфейсы по правилам дизайна.",
+  "desc_en": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
+  "tg_post": "https://t.me/github_raskopki/152",
+  "date": "2026-12-11"
+ },
+ {
   "repo": "JosssphZhou/poki",
   "category": "ai",
   "desc_ru": "Агент выполняет задачи в приложениях iPhone: читает экран, нажимает и печатает за вас.",
