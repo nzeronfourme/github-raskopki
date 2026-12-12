@@ -656,6 +656,14 @@
   "date": "2026-11-07"
  },
  {
+  "repo": "tiann/iDroid",
+  "category": "games",
+  "desc_ru": "Запуск iOS на Android-смартфоне без перепрошивки и root-доступа, прямо в приложении.",
+  "desc_en": "Open an app. You're in iOS.",
+  "tg_post": "https://t.me/github_raskopki/153",
+  "date": "2026-12-12"
+ },
+ {
   "repo": "bleachbit/bleachbit",
   "category": "files",
   "desc_ru": "Утилита для очистки Windows и Linux от временных файлов, кэша браузеров, куки и логов.",

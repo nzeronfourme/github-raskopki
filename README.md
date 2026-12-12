@@ -9,7 +9,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 - [Windows & Desktop](#windows--desktop) (25)
 - [AI & Agents](#ai--agents) (21)
 - [Video, Audio & Graphics](#video-audio--graphics) (28)
-- [Games & Emulators](#games--emulators) (8)
+- [Games & Emulators](#games--emulators) (9)
 - [Files & System](#files--system) (11)
 - [Network, Privacy & Downloads](#network-privacy--downloads) (14)
 - [Productivity & Documents](#productivity--documents) (7)
@@ -116,6 +116,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 | [Sunshine](https://github.com/LizardByte/Sunshine) | Self-hosted game stream host for Moonlight. | [post](https://t.me/github_raskopki/75) |
 | [pcsx2](https://github.com/pcsx2/pcsx2) | PCSX2 - The Playstation 2 Emulator | [post](https://t.me/github_raskopki/53) |
 | [rpcs3](https://github.com/RPCS3/rpcs3) | PlayStation 3 emulator and debugger | [post](https://t.me/github_raskopki/79) |
+| [iDroid](https://github.com/tiann/iDroid) | Open an app. You're in iOS. | [post](https://t.me/github_raskopki/153) |
 
 ## Files & System
 
