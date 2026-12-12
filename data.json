@@ -928,6 +928,14 @@
   "date": "2026-12-08"
  },
  {
+  "repo": "koala73/worldmonitor",
+  "category": "other",
+  "desc_ru": "Веб-сервис для наблюдения за геополитикой, конфликтами и рынками на одной карте.",
+  "desc_en": "Open-source real-time global intelligence dashboard, REST API, and MCP server",
+  "tg_post": "https://t.me/github_raskopki/154",
+  "date": "2026-12-12"
+ },
+ {
   "repo": "komi-store/komi-store",
   "category": "other",
   "desc_ru": "Каталог релизов с GitHub, Codeberg и Forgejo для поиска и установки программ.",
