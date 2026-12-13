@@ -9,7 +9,7 @@
 - [Windows и рабочий стол](#windows-и-рабочий-стол) (26)
 - [ИИ и агенты](#ии-и-агенты) (21)
 - [Видео, звук и графика](#видео-звук-и-графика) (28)
-- [Игры и эмуляторы](#игры-и-эмуляторы) (9)
+- [Игры и эмуляторы](#игры-и-эмуляторы) (10)
 - [Файлы и система](#файлы-и-система) (11)
 - [Сеть, приватность и загрузки](#сеть-приватность-и-загрузки) (14)
 - [Продуктивность и документы](#продуктивность-и-документы) (7)
@@ -111,6 +111,7 @@
 |---|---|---|
 | [dlss-swapper](https://github.com/beeradmoore/dlss-swapper) | Инструмент для обновления версий DLSS, FSR и XeSS в играх без ожидания патча от разработчиков. | [пост](https://t.me/github_raskopki/69) |
 | [AnyPS5](https://github.com/boykopovar/AnyPS5) | Переносит исполняемые файлы PS5 на Linux и Windows без эмуляции. | [пост](https://t.me/github_raskopki/34) |
+| [DroidDeck](https://github.com/Droid-Deck/DroidDeck) | Переносит SteamOS на Android: игровой режим Steam, Proton и рабочий стол Linux. | [пост](https://t.me/github_raskopki/156) |
 | [Mangohud](https://github.com/flightlessmango/Mangohud) | Оверлей для Vulkan и OpenGL: FPS, время кадра, температура и загрузка CPU и GPU. | [пост](https://t.me/github_raskopki/77) |
 | [Playnite](https://github.com/JosefNemec/Playnite) | Менеджер игр, который собирает библиотеки из разных магазинов и эмуляторов в один интерфейс. | [пост](https://t.me/github_raskopki/67) |
 | [KytyPS5](https://github.com/KytyPS5/KytyPS5) | Эмулятор PlayStation 5 с открытым кодом для Windows, Linux и macOS. | [пост](https://t.me/github_raskopki/8) |

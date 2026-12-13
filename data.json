@@ -616,6 +616,14 @@
   "date": "2026-10-18"
  },
  {
+  "repo": "Droid-Deck/DroidDeck",
+  "category": "games",
+  "desc_ru": "Переносит SteamOS на Android: игровой режим Steam, Proton и рабочий стол Linux.",
+  "desc_en": "DroidDeck brings the SteamOS experience to Android",
+  "tg_post": "https://t.me/github_raskopki/156",
+  "date": "2026-12-13"
+ },
+ {
   "repo": "flightlessmango/Mangohud",
   "category": "games",
   "desc_ru": "Оверлей для Vulkan и OpenGL: FPS, время кадра, температура и загрузка CPU и GPU.",

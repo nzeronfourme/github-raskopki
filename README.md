@@ -9,7 +9,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 - [Windows & Desktop](#windows--desktop) (26)
 - [AI & Agents](#ai--agents) (21)
 - [Video, Audio & Graphics](#video-audio--graphics) (28)
-- [Games & Emulators](#games--emulators) (9)
+- [Games & Emulators](#games--emulators) (10)
 - [Files & System](#files--system) (11)
 - [Network, Privacy & Downloads](#network-privacy--downloads) (14)
 - [Productivity & Documents](#productivity--documents) (7)
@@ -111,6 +111,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 |---|---|---|
 | [dlss-swapper](https://github.com/beeradmoore/dlss-swapper) | Swaps DLSS, FSR and XeSS DLLs in games to newer versions. | [post](https://t.me/github_raskopki/69) |
 | [AnyPS5](https://github.com/boykopovar/AnyPS5) | Tool for automatic PS5 executables porting to Linux and Windows | [post](https://t.me/github_raskopki/34) |
+| [DroidDeck](https://github.com/Droid-Deck/DroidDeck) | DroidDeck brings the SteamOS experience to Android | [post](https://t.me/github_raskopki/156) |
 | [Mangohud](https://github.com/flightlessmango/Mangohud) | A Vulkan and OpenGL overlay for monitoring FPS, temperatures, CPU/GPU load and more. | [post](https://t.me/github_raskopki/77) |
 | [Playnite](https://github.com/JosefNemec/Playnite) | Game library manager that unifies stores and emulators in one interface. | [post](https://t.me/github_raskopki/67) |
 | [KytyPS5](https://github.com/KytyPS5/KytyPS5) | PlayStation 5 translation layer for Windows, Linux and macOS | [post](https://t.me/github_raskopki/8) |
