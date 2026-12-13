@@ -152,6 +152,14 @@
   "date": "2026-10-17"
  },
  {
+  "repo": "Ray-lea/Argus",
+  "category": "windows",
+  "desc_ru": "Диспетчер задач для Windows с историей нагрузки, файлами и занятыми портами",
+  "desc_en": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+  "tg_post": "https://t.me/github_raskopki/155",
+  "date": "2026-12-13"
+ },
+ {
   "repo": "RoutineMiku/apkstart",
   "category": "windows",
   "desc_ru": "Ставит APK в Windows двойным кликом и запускает Android-приложения как обычные программы.",

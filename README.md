@@ -6,7 +6,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 
 ## Contents
 
-- [Windows & Desktop](#windows--desktop) (25)
+- [Windows & Desktop](#windows--desktop) (26)
 - [AI & Agents](#ai--agents) (21)
 - [Video, Audio & Graphics](#video-audio--graphics) (28)
 - [Games & Emulators](#games--emulators) (9)
@@ -38,6 +38,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 | [KuroCat](https://github.com/qianyiai/KuroCat) | KuroCat (唯一官网 kurocat.org) — Free open-source 3D/2D desktop typing cat & AI companion (Bongo Cat alternative | [post](https://t.me/github_raskopki/138) |
 | [QuickLook](https://github.com/QL-Win/QuickLook) | Bring macOS “Quick Look” feature to Windows | [post](https://t.me/github_raskopki/87) |
 | [windhawk](https://github.com/ramensoftware/windhawk) | Marketplace of mods for Windows programs: they change how apps behave and look without touching their code. | [post](https://t.me/github_raskopki/31) |
+| [Argus](https://github.com/Ray-lea/Argus) | 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit. | [post](https://t.me/github_raskopki/155) |
 | [apkstart](https://github.com/RoutineMiku/apkstart) | Windows runner for Android apps: double-click an APK, apps open as separate windows. | [post](https://t.me/github_raskopki/103) |
 | [ResChanger](https://github.com/skretny/ResChanger) | Portable hotkey resolution switcher for Windows, made for CS2 and Deadlock players. | [post](https://t.me/github_raskopki/104) |
 | [EverythingToolbar](https://github.com/srwi/EverythingToolbar) | Everything integration for the Windows taskbar. | [post](https://t.me/github_raskopki/45) |

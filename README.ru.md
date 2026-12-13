@@ -6,7 +6,7 @@
 
 ## Содержание
 
-- [Windows и рабочий стол](#windows-и-рабочий-стол) (25)
+- [Windows и рабочий стол](#windows-и-рабочий-стол) (26)
 - [ИИ и агенты](#ии-и-агенты) (21)
 - [Видео, звук и графика](#видео-звук-и-графика) (28)
 - [Игры и эмуляторы](#игры-и-эмуляторы) (9)
@@ -38,6 +38,7 @@
 | [KuroCat](https://github.com/qianyiai/KuroCat) | Настольный питомец: кот печатает вместе с клавиатурой и закрывает глаза при вводе пароля. | [пост](https://t.me/github_raskopki/138) |
 | [QuickLook](https://github.com/QL-Win/QuickLook) | Добавляет в Windows мгновенный предпросмотр файлов по пробелу, как Quick Look в macOS. | [пост](https://t.me/github_raskopki/87) |
 | [windhawk](https://github.com/ramensoftware/windhawk) | Маркетплейс модов для Windows-программ: меняют поведение и вид приложений без правки кода. | [пост](https://t.me/github_raskopki/31) |
+| [Argus](https://github.com/Ray-lea/Argus) | Диспетчер задач для Windows с историей нагрузки, файлами и занятыми портами | [пост](https://t.me/github_raskopki/155) |
 | [apkstart](https://github.com/RoutineMiku/apkstart) | Ставит APK в Windows двойным кликом и запускает Android-приложения как обычные программы. | [пост](https://t.me/github_raskopki/103) |
 | [ResChanger](https://github.com/skretny/ResChanger) | Портативная утилита для Windows 10 и 11: переключает разрешение и частоту обновления по хоткею. | [пост](https://t.me/github_raskopki/104) |
 | [EverythingToolbar](https://github.com/srwi/EverythingToolbar) | Встраивает поиск по файлам на движке Everything прямо в панель задач Windows. | [пост](https://t.me/github_raskopki/45) |
