@@ -816,6 +816,14 @@
   "date": "2026-12-11"
  },
  {
+  "repo": "net-merge/net-merge",
+  "category": "net",
+  "desc_ru": "Объединяет Wi-Fi, кабель, мобильный интернет и раздачу с телефона для загрузок",
+  "desc_en": "Use all your internet connections at once on Windows, macOS, Linux and Android",
+  "tg_post": "https://t.me/github_raskopki/157",
+  "date": "2026-12-14"
+ },
+ {
   "repo": "NineUPFLOW/Zephyron",
   "category": "net",
   "desc_ru": "Сортирует трафик Windows по сайтам и программам: напрямую, через обход блокировок или VPN.",
