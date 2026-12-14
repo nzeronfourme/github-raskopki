@@ -104,6 +104,14 @@
   "date": "2026-11-21"
  },
  {
+  "repo": "Lemxy/WinRust",
+  "category": "windows",
+  "desc_ru": "Замена оболочки Windows: панель задач, проводник, поиск и диспетчер на Rust.",
+  "desc_en": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner.",
+  "tg_post": "https://t.me/github_raskopki/158",
+  "date": "2026-12-14"
+ },
+ {
   "repo": "memstechtips/Winhance",
   "category": "windows",
   "desc_ru": "Инструмент для очистки и настройки Windows 10 и 11.",
