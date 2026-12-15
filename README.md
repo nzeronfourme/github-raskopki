@@ -7,7 +7,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 ## Contents
 
 - [Windows & Desktop](#windows--desktop) (27)
-- [AI & Agents](#ai--agents) (21)
+- [AI & Agents](#ai--agents) (22)
 - [Video, Audio & Graphics](#video-audio--graphics) (28)
 - [Games & Emulators](#games--emulators) (10)
 - [Files & System](#files--system) (11)
@@ -65,6 +65,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 177 scientific skills that turn any AI agent into an AI scientist. | [post](https://t.me/github_raskopki/39) |
 | [rea](https://github.com/morluto/rea) | Reverse engineer anything with agents, from app behavior down to native binaries. | [post](https://t.me/github_raskopki/33) |
 | [last30days-skill](https://github.com/mvanhorn/last30days-skill) | Agent skill that researches a topic across Reddit, X, YouTube, HN and the web. | [post](https://t.me/github_raskopki/106) |
+| [open-artifacts](https://github.com/openartifactsai/open-artifacts) | Open, agent- and model-agnostic artifacts, all saved locally as plain files | [post](https://t.me/github_raskopki/159) |
 | [phone-harness](https://github.com/phone-harness/phone-harness) | let your agent control your phone | [post](https://t.me/github_raskopki/127) |
 | [ruflo](https://github.com/ruvnet/ruflo) | Agent harness for Claude Code and Codex: tools, memory, loops and control. | [post](https://t.me/github_raskopki/36) |
 | [craft-anything](https://github.com/storytold/craft-anything) | Craft Anything: understand how any software works, and craft your own. | [post](https://t.me/github_raskopki/73) |

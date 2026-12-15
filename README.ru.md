@@ -7,7 +7,7 @@
 ## Содержание
 
 - [Windows и рабочий стол](#windows-и-рабочий-стол) (27)
-- [ИИ и агенты](#ии-и-агенты) (21)
+- [ИИ и агенты](#ии-и-агенты) (22)
 - [Видео, звук и графика](#видео-звук-и-графика) (28)
 - [Игры и эмуляторы](#игры-и-эмуляторы) (10)
 - [Файлы и система](#файлы-и-система) (11)
@@ -65,6 +65,7 @@
 | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | Набор из 177 научных навыков для ИИ-агентов. | [пост](https://t.me/github_raskopki/39) |
 | [rea](https://github.com/morluto/rea) | Связка кодового агента с инструментами реверс-инжиниринга бинарников и приложений. | [пост](https://t.me/github_raskopki/33) |
 | [last30days-skill](https://github.com/mvanhorn/last30days-skill) | Навык для ИИ-агентов: ищет свежие публикации по теме в Reddit, X, YouTube и Hacker News. | [пост](https://t.me/github_raskopki/106) |
+| [open-artifacts](https://github.com/openartifactsai/open-artifacts) | Плагин для ИИ-агентов: делает редактируемые слайды, таблицы, доски и документы. | [пост](https://t.me/github_raskopki/159) |
 | [phone-harness](https://github.com/phone-harness/phone-harness) | Управление реальным телефоном из ИИ-агента: нажатия, печать, прокрутка и чтение экрана. | [пост](https://t.me/github_raskopki/127) |
 | [ruflo](https://github.com/ruvnet/ruflo) | Надстройка для Claude Code и Codex: инструменты, память, циклы и контроль для агентов. | [пост](https://t.me/github_raskopki/36) |
 | [craft-anything](https://github.com/storytold/craft-anything) | Инструмент для разбора сайтов, приложений и игр и сборки собственных версий с помощью ИИ. | [пост](https://t.me/github_raskopki/73) |

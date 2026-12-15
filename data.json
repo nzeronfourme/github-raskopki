@@ -328,6 +328,14 @@
   "date": "2026-11-20"
  },
  {
+  "repo": "openartifactsai/open-artifacts",
+  "category": "ai",
+  "desc_ru": "Плагин для ИИ-агентов: делает редактируемые слайды, таблицы, доски и документы.",
+  "desc_en": "Open, agent- and model-agnostic artifacts, all saved locally as plain files",
+  "tg_post": "https://t.me/github_raskopki/159",
+  "date": "2026-12-15"
+ },
+ {
   "repo": "phone-harness/phone-harness",
   "category": "ai",
   "desc_ru": "Управление реальным телефоном из ИИ-агента: нажатия, печать, прокрутка и чтение экрана.",
