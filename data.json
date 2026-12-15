@@ -776,6 +776,14 @@
   "date": "2026-10-21"
  },
  {
+  "repo": "tw93/Mole",
+  "category": "files",
+  "desc_ru": "Очищает macOS, Windows и Linux от кешей, лишних файлов и программ.",
+  "desc_en": "🐹 Open-source Mac and PC cleaner.",
+  "tg_post": "https://t.me/github_raskopki/160",
+  "date": "2026-12-15"
+ },
+ {
   "repo": "yjid/kensaku",
   "category": "files",
   "desc_ru": "Локальный лаунчер для поиска файлов на компьютере, висит в трее и вызывается горячей клавишей.",
