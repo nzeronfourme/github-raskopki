@@ -7,7 +7,7 @@
 ## Содержание
 
 - [Windows и рабочий стол](#windows-и-рабочий-стол) (28)
-- [ИИ и агенты](#ии-и-агенты) (22)
+- [ИИ и агенты](#ии-и-агенты) (23)
 - [Видео, звук и графика](#видео-звук-и-графика) (28)
 - [Игры и эмуляторы](#игры-и-эмуляторы) (10)
 - [Файлы и система](#файлы-и-система) (12)
@@ -71,6 +71,7 @@
 | [ruflo](https://github.com/ruvnet/ruflo) | Надстройка для Claude Code и Codex: инструменты, память, циклы и контроль для агентов. | [пост](https://t.me/github_raskopki/36) |
 | [craft-anything](https://github.com/storytold/craft-anything) | Инструмент для разбора сайтов, приложений и игр и сборки собственных версий с помощью ИИ. | [пост](https://t.me/github_raskopki/73) |
 | [unsloth](https://github.com/unslothai/unsloth) | Запуск и дообучение нейросетей на своём компьютере без облака. | [пост](https://t.me/github_raskopki/146) |
+| [Luna-Translator](https://github.com/VUILabsAI/Luna-Translator) | Перевод речи в реальном времени: субтитры и озвучка на другом языке. | [пост](https://t.me/github_raskopki/162) |
 | [Mika](https://github.com/wangzan101/Mika) | Агент для Android: выполняет задачи в приложениях и браузере на фоновом экране. | [пост](https://t.me/github_raskopki/137) |
 | [forma](https://github.com/wrong-nebula/forma) | Движок для ИИ-агентов: строит твёрдотельные 3D-модели по описанию и отдаёт в CAD и glb. | [пост](https://t.me/github_raskopki/144) |
 | [skills-manager](https://github.com/xingkongliang/skills-manager) | Управляет навыками ИИ-агентов и переносит их между редакторами кода с резервными копиями. | [пост](https://t.me/github_raskopki/129) |

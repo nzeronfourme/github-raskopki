@@ -376,6 +376,14 @@
   "date": "2026-12-08"
  },
  {
+  "repo": "VUILabsAI/Luna-Translator",
+  "category": "ai",
+  "desc_ru": "Перевод речи в реальном времени: субтитры и озвучка на другом языке.",
+  "desc_en": "The world's fastest real-time speech-to-speech simultaneous interpreting product & open-source solution",
+  "tg_post": "https://t.me/github_raskopki/162",
+  "date": "2026-12-16"
+ },
+ {
   "repo": "wangzan101/Mika",
   "category": "ai",
   "desc_ru": "Агент для Android: выполняет задачи в приложениях и браузере на фоновом экране.",
