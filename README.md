@@ -6,7 +6,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 
 ## Contents
 
-- [Windows & Desktop](#windows--desktop) (27)
+- [Windows & Desktop](#windows--desktop) (28)
 - [AI & Agents](#ai--agents) (22)
 - [Video, Audio & Graphics](#video-audio--graphics) (28)
 - [Games & Emulators](#games--emulators) (10)
@@ -26,6 +26,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 | [OpenRGB](https://github.com/CalcProgrammer1/OpenRGB) | Open source RGB lighting control without manufacturer software. Windows, Linux and macOS. | [post](https://t.me/github_raskopki/64) |
 | [winutil](https://github.com/ChrisTitusTech/winutil) | Chris Titus Tech's Windows Utility - Install Programs, Tweaks, Fixes, and Updates | [post](https://t.me/github_raskopki/60) |
 | [phonebox](https://github.com/ersinkoc/phonebox) | Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. | [post](https://t.me/github_raskopki/135) |
+| [StellarHub](https://github.com/estebanarosemena/StellarHub) | No bloatware, no account, no subscriptions, no payments, no telemetry; free forever. | [post](https://t.me/github_raskopki/161) |
 | [Seelen-UI](https://github.com/eythaann/Seelen-UI) | The Fully Customizable Desktop Environment for Windows 10/11. | [post](https://t.me/github_raskopki/58) |
 | [Flow.Launcher](https://github.com/Flow-Launcher/Flow.Launcher) | :mag: Quick file search & app launcher for Windows with community-made plugins | [post](https://t.me/github_raskopki/61) |
 | [optimizer](https://github.com/hellzerg/optimizer) | The finest Windows Optimizer | [post](https://t.me/github_raskopki/62) |

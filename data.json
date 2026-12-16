@@ -56,6 +56,14 @@
   "date": "2026-12-03"
  },
  {
+  "repo": "estebanarosemena/StellarHub",
+  "category": "windows",
+  "desc_ru": "Утилита для мониторинга и обслуживания ПК: статистика, обновления, очистка и тесты",
+  "desc_en": "No bloatware, no account, no subscriptions, no payments, no telemetry; free forever.",
+  "tg_post": "https://t.me/github_raskopki/161",
+  "date": "2026-12-16"
+ },
+ {
   "repo": "eythaann/Seelen-UI",
   "category": "windows",
   "desc_ru": "Заменяет рабочее окружение Windows на собственное: панель задач, меню Пуск и виджеты.",
