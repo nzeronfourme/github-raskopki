@@ -7,7 +7,7 @@
 ## Содержание
 
 - [Windows и рабочий стол](#windows-и-рабочий-стол) (28)
-- [ИИ и агенты](#ии-и-агенты) (23)
+- [ИИ и агенты](#ии-и-агенты) (24)
 - [Видео, звук и графика](#видео-звук-и-графика) (28)
 - [Игры и эмуляторы](#игры-и-эмуляторы) (10)
 - [Файлы и система](#файлы-и-система) (12)
@@ -69,6 +69,7 @@
 | [open-artifacts](https://github.com/openartifactsai/open-artifacts) | Плагин для ИИ-агентов: делает редактируемые слайды, таблицы, доски и документы. | [пост](https://t.me/github_raskopki/159) |
 | [phone-harness](https://github.com/phone-harness/phone-harness) | Управление реальным телефоном из ИИ-агента: нажатия, печать, прокрутка и чтение экрана. | [пост](https://t.me/github_raskopki/127) |
 | [ruflo](https://github.com/ruvnet/ruflo) | Надстройка для Claude Code и Codex: инструменты, память, циклы и контроль для агентов. | [пост](https://t.me/github_raskopki/36) |
+| [opensky](https://github.com/saadkamal/opensky) | ИИ-агент для управления рабочим столом голосом или текстом на macOS, Windows и Linux | [пост](https://t.me/github_raskopki/163) |
 | [craft-anything](https://github.com/storytold/craft-anything) | Инструмент для разбора сайтов, приложений и игр и сборки собственных версий с помощью ИИ. | [пост](https://t.me/github_raskopki/73) |
 | [unsloth](https://github.com/unslothai/unsloth) | Запуск и дообучение нейросетей на своём компьютере без облака. | [пост](https://t.me/github_raskopki/146) |
 | [Luna-Translator](https://github.com/VUILabsAI/Luna-Translator) | Перевод речи в реальном времени: субтитры и озвучка на другом языке. | [пост](https://t.me/github_raskopki/162) |

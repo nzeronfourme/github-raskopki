@@ -360,6 +360,14 @@
   "date": "2026-10-19"
  },
  {
+  "repo": "saadkamal/opensky",
+  "category": "ai",
+  "desc_ru": "ИИ-агент для управления рабочим столом голосом или текстом на macOS, Windows и Linux",
+  "desc_en": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux.",
+  "tg_post": "https://t.me/github_raskopki/163",
+  "date": "2026-12-17"
+ },
+ {
   "repo": "storytold/craft-anything",
   "category": "ai",
   "desc_ru": "Инструмент для разбора сайтов, приложений и игр и сборки собственных версий с помощью ИИ.",

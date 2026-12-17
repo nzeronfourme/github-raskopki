@@ -7,7 +7,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 ## Contents
 
 - [Windows & Desktop](#windows--desktop) (28)
-- [AI & Agents](#ai--agents) (23)
+- [AI & Agents](#ai--agents) (24)
 - [Video, Audio & Graphics](#video-audio--graphics) (28)
 - [Games & Emulators](#games--emulators) (10)
 - [Files & System](#files--system) (12)
@@ -69,6 +69,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 | [open-artifacts](https://github.com/openartifactsai/open-artifacts) | Open, agent- and model-agnostic artifacts, all saved locally as plain files | [post](https://t.me/github_raskopki/159) |
 | [phone-harness](https://github.com/phone-harness/phone-harness) | let your agent control your phone | [post](https://t.me/github_raskopki/127) |
 | [ruflo](https://github.com/ruvnet/ruflo) | Agent harness for Claude Code and Codex: tools, memory, loops and control. | [post](https://t.me/github_raskopki/36) |
+| [opensky](https://github.com/saadkamal/opensky) | The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. | [post](https://t.me/github_raskopki/163) |
 | [craft-anything](https://github.com/storytold/craft-anything) | Craft Anything: understand how any software works, and craft your own. | [post](https://t.me/github_raskopki/73) |
 | [unsloth](https://github.com/unslothai/unsloth) | Local UI to run and train LLMs and diffusion models. | [post](https://t.me/github_raskopki/146) |
 | [Luna-Translator](https://github.com/VUILabsAI/Luna-Translator) | The world's fastest real-time speech-to-speech simultaneous interpreting product & open-source solution | [post](https://t.me/github_raskopki/162) |
