@@ -12,7 +12,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 - [Games & Emulators](#games--emulators) (10)
 - [Files & System](#files--system) (12)
 - [Network, Privacy & Downloads](#network-privacy--downloads) (15)
-- [Productivity & Documents](#productivity--documents) (7)
+- [Productivity & Documents](#productivity--documents) (8)
 - [Other](#other) (4)
 
 ## Windows & Desktop
@@ -170,6 +170,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 | [MarkMello](https://github.com/dartdavros/MarkMello) | Markdown viewer and editor that opens documents in a clean reading mode. | [post](https://t.me/github_raskopki/116) |
 | [normcap](https://github.com/dynobo/normcap) | OCR powered screen-capture tool to capture information instead of images | [post](https://t.me/github_raskopki/122) |
 | [excalidraw](https://github.com/excalidraw/excalidraw) | Virtual whiteboard for sketching hand-drawn like diagrams | [post](https://t.me/github_raskopki/123) |
+| [genoffice](https://github.com/genspark-ai/genoffice) | Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI | [post](https://t.me/github_raskopki/164) |
 | [ppt-master](https://github.com/hugohe3/ppt-master) | Turns documents and topics into native, editable PowerPoint decks. | [post](https://t.me/github_raskopki/46) |
 | [pot-desktop](https://github.com/pot-app/pot-desktop) | Cross-platform text translation and OCR tool for Windows, macOS and Linux. | [post](https://t.me/github_raskopki/94) |
 | [MROffice](https://github.com/XinaTian/MROffice) | Open-source browser editors for documents, spreadsheets, presentations and PDF, with an AI copilot. | [post](https://t.me/github_raskopki/125) |

@@ -968,6 +968,14 @@
   "date": "2026-11-27"
  },
  {
+  "repo": "genspark-ai/genoffice",
+  "category": "docs",
+  "desc_ru": "Офисный пакет с ИИ-агентом для работы с документами, таблицами и презентациями.",
+  "desc_en": "Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI",
+  "tg_post": "https://t.me/github_raskopki/164",
+  "date": "2026-12-17"
+ },
+ {
   "repo": "hugohe3/ppt-master",
   "category": "docs",
   "desc_ru": "Собирает редактируемый PPTX из PDF, DOCX и веб-страниц для доработки в PowerPoint.",
