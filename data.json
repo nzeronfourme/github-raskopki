@@ -392,6 +392,14 @@
   "date": "2026-12-16"
  },
  {
+  "repo": "walidboulanouar/freefall",
+  "category": "ai",
+  "desc_ru": "Голосовой агент управляет компьютером: видит экран, кликает и печатает в приложениях.",
+  "desc_en": "The #1 open-source alternative to OpenAI Skydive.",
+  "tg_post": "https://t.me/github_raskopki/165",
+  "date": "2026-12-18"
+ },
+ {
   "repo": "wangzan101/Mika",
   "category": "ai",
   "desc_ru": "Агент для Android: выполняет задачи в приложениях и браузере на фоновом экране.",

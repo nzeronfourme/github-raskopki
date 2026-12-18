@@ -7,7 +7,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 ## Contents
 
 - [Windows & Desktop](#windows--desktop) (28)
-- [AI & Agents](#ai--agents) (24)
+- [AI & Agents](#ai--agents) (25)
 - [Video, Audio & Graphics](#video-audio--graphics) (28)
 - [Games & Emulators](#games--emulators) (10)
 - [Files & System](#files--system) (12)
@@ -73,6 +73,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 | [craft-anything](https://github.com/storytold/craft-anything) | Craft Anything: understand how any software works, and craft your own. | [post](https://t.me/github_raskopki/73) |
 | [unsloth](https://github.com/unslothai/unsloth) | Local UI to run and train LLMs and diffusion models. | [post](https://t.me/github_raskopki/146) |
 | [Luna-Translator](https://github.com/VUILabsAI/Luna-Translator) | The world's fastest real-time speech-to-speech simultaneous interpreting product & open-source solution | [post](https://t.me/github_raskopki/162) |
+| [freefall](https://github.com/walidboulanouar/freefall) | The #1 open-source alternative to OpenAI Skydive. | [post](https://t.me/github_raskopki/165) |
 | [Mika](https://github.com/wangzan101/Mika) | An on-device AI agent for Android that operates apps and the web to get things done for you. | [post](https://t.me/github_raskopki/137) |
 | [forma](https://github.com/wrong-nebula/forma) | A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents | [post](https://t.me/github_raskopki/144) |
 | [skills-manager](https://github.com/xingkongliang/skills-manager) | A lightweight desktop app to manage, sync, and organize AI agent skills across 50+ coding tools | [post](https://t.me/github_raskopki/129) |
