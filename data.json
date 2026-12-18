@@ -472,6 +472,14 @@
   "date": "2026-11-15"
  },
  {
+  "repo": "glincker/thesvg",
+  "category": "media",
+  "desc_ru": "Каталог фирменных логотипов, иконок и флагов в SVG для дизайна и разработки",
+  "desc_en": "The open SVG brand library: 8,100+ brand logos and cloud icons (AWS, Azure, GCP) as official SVG.",
+  "tg_post": "https://t.me/github_raskopki/166",
+  "date": "2026-12-18"
+ },
+ {
   "repo": "hacksider/Deep-Live-Cam",
   "category": "media",
   "desc_ru": "Программа меняет лицо в реальном времени на видео и в прямом эфире по одному фото.",

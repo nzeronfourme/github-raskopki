@@ -8,7 +8,7 @@
 
 - [Windows и рабочий стол](#windows-и-рабочий-стол) (28)
 - [ИИ и агенты](#ии-и-агенты) (25)
-- [Видео, звук и графика](#видео-звук-и-графика) (28)
+- [Видео, звук и графика](#видео-звук-и-графика) (29)
 - [Игры и эмуляторы](#игры-и-эмуляторы) (10)
 - [Файлы и система](#файлы-и-система) (12)
 - [Сеть, приватность и загрузки](#сеть-приватность-и-загрузки) (15)
@@ -88,6 +88,7 @@
 | [VoiceStudio](https://github.com/debpalash/VoiceStudio) | Локальная AI-студия озвучки, которая работает на устройстве без облака. | [пост](https://t.me/github_raskopki/68) |
 | [fxsound-app](https://github.com/fxsound2/fxsound-app) | Улучшает звук компьютера фоновой обработкой: эквалайзер, усиление и эффекты. | [пост](https://t.me/github_raskopki/32) |
 | [openscreen](https://github.com/getopenscreen/openscreen) | Записывает окно или весь экран с микрофоном и системным звуком для демо и обучающих видео. | [пост](https://t.me/github_raskopki/95) |
+| [thesvg](https://github.com/glincker/thesvg) | Каталог фирменных логотипов, иконок и флагов в SVG для дизайна и разработки | [пост](https://t.me/github_raskopki/166) |
 | [Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) | Программа меняет лицо в реальном времени на видео и в прямом эфире по одному фото. | [пост](https://t.me/github_raskopki/91) |
 | [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | Собирает короткие видео из темы: сценарий, кадры, озвучка, субтитры и монтаж. | [пост](https://t.me/github_raskopki/134) |
 | [peakcut](https://github.com/haziqahmedqasmi/peakcut) | Нарезает длинные видео и стримы в вертикальные клипы с пословными субтитрами. | [пост](https://t.me/github_raskopki/121) |
