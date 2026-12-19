@@ -10,7 +10,7 @@
 - [ИИ и агенты](#ии-и-агенты) (25)
 - [Видео, звук и графика](#видео-звук-и-графика) (29)
 - [Игры и эмуляторы](#игры-и-эмуляторы) (10)
-- [Файлы и система](#файлы-и-система) (12)
+- [Файлы и система](#файлы-и-система) (13)
 - [Сеть, приватность и загрузки](#сеть-приватность-и-загрузки) (15)
 - [Продуктивность и документы](#продуктивность-и-документы) (8)
 - [Прочее](#прочее) (4)
@@ -134,6 +134,7 @@
 | [bleachbit](https://github.com/bleachbit/bleachbit) | Утилита для очистки Windows и Linux от временных файлов, кэша браузеров, куки и логов. | [пост](https://t.me/github_raskopki/96) |
 | [UniGetUI](https://github.com/Devolutions/UniGetUI) | Графическая оболочка над winget, Scoop и Chocolatey в одном окне. | [пост](https://t.me/github_raskopki/66) |
 | [cleanyourtv](https://github.com/Gathin23/cleanyourtv) | Лаунчер для Android TV: убирает рекламные ряды и мусорные сервисы, меняет домашний экран. | [пост](https://t.me/github_raskopki/41) |
+| [MangoDisk](https://github.com/harry0703/MangoDisk) | Утилита для анализа занятого места на диске, очистки кешей и поиска дубликатов. | [пост](https://t.me/github_raskopki/167) |
 | [Filee](https://github.com/KnifeLemon/Filee) | Бесплатный конвертер файлов работает через перетаскивание. | [пост](https://t.me/github_raskopki/47) |
 | [Arke](https://github.com/Koimsurai/Arke) | Файловый менеджер для Windows с индексным поиском, вкладками и двумя панелями. | [пост](https://t.me/github_raskopki/150) |
 | [roomy](https://github.com/krezio/roomy) | Показывает, чем занят диск, и удаляет безопасный мусор по одному клику, объясняя каждый файл. | [пост](https://t.me/github_raskopki/120) |

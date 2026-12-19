@@ -760,6 +760,14 @@
   "date": "2026-10-21"
  },
  {
+  "repo": "harry0703/MangoDisk",
+  "category": "files",
+  "desc_ru": "Утилита для анализа занятого места на диске, очистки кешей и поиска дубликатов.",
+  "desc_en": "Safety-first disk cleaner and space analyzer for macOS, Windows and Linux, with duplicate cleanup, app",
+  "tg_post": "https://t.me/github_raskopki/167",
+  "date": "2026-12-19"
+ },
+ {
   "repo": "KnifeLemon/Filee",
   "category": "files",
   "desc_ru": "Бесплатный конвертер файлов работает через перетаскивание.",
