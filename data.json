@@ -840,6 +840,14 @@
   "date": "2026-11-04"
  },
  {
+  "repo": "anefzaoui/misterdownloadmanager",
+  "category": "net",
+  "desc_ru": "Менеджер загрузок с докачкой файлов, видео с веб-страниц, торрентами и планировщиком.",
+  "desc_en": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure",
+  "tg_post": "https://t.me/github_raskopki/168",
+  "date": "2026-12-19"
+ },
+ {
   "repo": "AyuGram/AyuGramDesktop",
   "category": "net",
   "desc_ru": "Десктопный клиент Telegram с расширенной настройкой вида и режимом невидимки.",
