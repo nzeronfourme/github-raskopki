@@ -10,7 +10,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 - [AI & Agents](#ai--agents) (25)
 - [Video, Audio & Graphics](#video-audio--graphics) (29)
 - [Games & Emulators](#games--emulators) (10)
-- [Files & System](#files--system) (13)
+- [Files & System](#files--system) (14)
 - [Network, Privacy & Downloads](#network-privacy--downloads) (16)
 - [Productivity & Documents](#productivity--documents) (8)
 - [Other](#other) (4)
@@ -132,6 +132,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 | App | Description | Post |
 |---|---|---|
 | [bleachbit](https://github.com/bleachbit/bleachbit) | BleachBit system cleaner for Windows and Linux | [post](https://t.me/github_raskopki/96) |
+| [RID-Uninstaller](https://github.com/Buggo404/RID-Uninstaller) | Open-source Windows uninstaller: removes programs with their leftovers, shows why each leftover was found | [post](https://t.me/github_raskopki/170) |
 | [UniGetUI](https://github.com/Devolutions/UniGetUI) | The graphical interface for your Windows package managers. | [post](https://t.me/github_raskopki/66) |
 | [cleanyourtv](https://github.com/Gathin23/cleanyourtv) | Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home. | [post](https://t.me/github_raskopki/41) |
 | [MangoDisk](https://github.com/harry0703/MangoDisk) | Safety-first disk cleaner and space analyzer for macOS, Windows and Linux, with duplicate cleanup, app | [post](https://t.me/github_raskopki/167) |
