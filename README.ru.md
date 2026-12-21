@@ -8,7 +8,7 @@
 
 - [Windows и рабочий стол](#windows-и-рабочий-стол) (28)
 - [ИИ и агенты](#ии-и-агенты) (25)
-- [Видео, звук и графика](#видео-звук-и-графика) (30)
+- [Видео, звук и графика](#видео-звук-и-графика) (31)
 - [Игры и эмуляторы](#игры-и-эмуляторы) (10)
 - [Файлы и система](#файлы-и-система) (14)
 - [Сеть, приватность и загрузки](#сеть-приватность-и-загрузки) (16)
@@ -98,6 +98,7 @@
 | [brag](https://github.com/latent-spaces/brag) | Агентский скилл: превращает готовый проект в короткое видео для запуска с музыкой и текстом. | [пост](https://t.me/github_raskopki/78) |
 | [lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | Набор киношных стилей для роликов, которые собирает ии-агент по описанию. | [пост](https://t.me/github_raskopki/55) |
 | [Veyra-NRVideo](https://github.com/Likely7/Veyra-NRVideo) | Плеер и захват для Windows 11 с апскейлингом, HDR и генерацией кадров на GPU. | [пост](https://t.me/github_raskopki/109) |
+| [snow-shot](https://github.com/mg-chao/snow-shot) | Скриншоты с прокруткой, разметкой, OCR и запись экрана на Windows и macOS. | [пост](https://t.me/github_raskopki/172) |
 | [lossless-cut](https://github.com/mifi/lossless-cut) | Инструмент для нарезки видео и аудио без перекодирования и потери качества. | [пост](https://t.me/github_raskopki/71) |
 | [ScreenToGif](https://github.com/NickeManarin/ScreenToGif) | Записывает область экрана и сохраняет в GIF или видео, с встроенным редактором кадров. | [пост](https://t.me/github_raskopki/102) |
 | [nuclear](https://github.com/nukeop/nuclear) | Музыкальный плеер без рекламы, который ищет песни на просторах сети и собирает плейлисты. | [пост](https://t.me/github_raskopki/38) |

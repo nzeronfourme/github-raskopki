@@ -8,7 +8,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 
 - [Windows & Desktop](#windows--desktop) (28)
 - [AI & Agents](#ai--agents) (25)
-- [Video, Audio & Graphics](#video-audio--graphics) (30)
+- [Video, Audio & Graphics](#video-audio--graphics) (31)
 - [Games & Emulators](#games--emulators) (10)
 - [Files & System](#files--system) (14)
 - [Network, Privacy & Downloads](#network-privacy--downloads) (16)
@@ -98,6 +98,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 | [brag](https://github.com/latent-spaces/brag) | Agent skill that turns a finished project into a short launch video in one command. | [post](https://t.me/github_raskopki/78) |
 | [lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | Toolbox of film styles for Claude Code, ready to use or extended with your own. | [post](https://t.me/github_raskopki/55) |
 | [Veyra-NRVideo](https://github.com/Likely7/Veyra-NRVideo) | Windows video player and capture tool with upscaling, HDR and frame generation. | [post](https://t.me/github_raskopki/109) |
+| [snow-shot](https://github.com/mg-chao/snow-shot) | Snow Shot is free, open-source screenshot software and a screen recording tool for Windows and macOS, with | [post](https://t.me/github_raskopki/172) |
 | [lossless-cut](https://github.com/mifi/lossless-cut) | The swiss army knife of lossless video/audio editing | [post](https://t.me/github_raskopki/71) |
 | [ScreenToGif](https://github.com/NickeManarin/ScreenToGif) | ScreenToGif allows you to record a selected area of your screen, edit and save it as a gif or video. | [post](https://t.me/github_raskopki/102) |
 | [nuclear](https://github.com/nukeop/nuclear) | Streaming music player that finds free music for you | [post](https://t.me/github_raskopki/38) |

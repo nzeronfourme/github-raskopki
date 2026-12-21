@@ -552,6 +552,14 @@
   "date": "2026-11-21"
  },
  {
+  "repo": "mg-chao/snow-shot",
+  "category": "media",
+  "desc_ru": "Скриншоты с прокруткой, разметкой, OCR и запись экрана на Windows и macOS.",
+  "desc_en": "Snow Shot is free, open-source screenshot software and a screen recording tool for Windows and macOS, with",
+  "tg_post": "https://t.me/github_raskopki/172",
+  "date": "2026-12-21"
+ },
+ {
   "repo": "mifi/lossless-cut",
   "category": "media",
   "desc_ru": "Инструмент для нарезки видео и аудио без перекодирования и потери качества.",
