@@ -224,6 +224,14 @@
   "date": "2026-11-17"
  },
  {
+  "repo": "zenvyzenshiro/zenlink",
+  "category": "windows",
+  "desc_ru": "Транслирует экран iPhone, iPad и Android на Windows с управлением мышью и клавиатурой.",
+  "desc_en": "ZenLink — Native iPhone, iPad & Android screen mirroring for Windows.",
+  "tg_post": "https://t.me/github_raskopki/173",
+  "date": "2026-12-21"
+ },
+ {
   "repo": "addyosmani/agent-skills",
   "category": "ai",
   "desc_ru": "Набор из 25 навыков для ИИ-агентов, которые ведут разработку от постановки задачи до выпуска.",

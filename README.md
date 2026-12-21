@@ -6,7 +6,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 
 ## Contents
 
-- [Windows & Desktop](#windows--desktop) (28)
+- [Windows & Desktop](#windows--desktop) (29)
 - [AI & Agents](#ai--agents) (25)
 - [Video, Audio & Graphics](#video-audio--graphics) (31)
 - [Games & Emulators](#games--emulators) (10)
@@ -47,6 +47,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 | [Sucrose](https://github.com/Taiizor/Sucrose) | Wallpaper engine with interactive wallpapers: GIF, video and web pages. | [post](https://t.me/github_raskopki/83) |
 | [DeskBox](https://github.com/Tianyu199509/DeskBox) | A free, open-source Windows desktop organizer with native-feeling WinUI 3 widgets. | [post](https://t.me/github_raskopki/131) |
 | [TranslucentTB](https://github.com/TranslucentTB/TranslucentTB) | A lightweight utility that makes the Windows taskbar translucent/transparent. | [post](https://t.me/github_raskopki/100) |
+| [zenlink](https://github.com/zenvyzenshiro/zenlink) | ZenLink — Native iPhone, iPad & Android screen mirroring for Windows. | [post](https://t.me/github_raskopki/173) |
 
 ## AI & Agents
 

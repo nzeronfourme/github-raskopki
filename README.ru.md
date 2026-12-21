@@ -6,7 +6,7 @@
 
 ## Содержание
 
-- [Windows и рабочий стол](#windows-и-рабочий-стол) (28)
+- [Windows и рабочий стол](#windows-и-рабочий-стол) (29)
 - [ИИ и агенты](#ии-и-агенты) (25)
 - [Видео, звук и графика](#видео-звук-и-графика) (31)
 - [Игры и эмуляторы](#игры-и-эмуляторы) (10)
@@ -47,6 +47,7 @@
 | [Sucrose](https://github.com/Taiizor/Sucrose) | Инструмент для живых обоев рабочего стола из гифок, видео и веб-страниц. | [пост](https://t.me/github_raskopki/83) |
 | [DeskBox](https://github.com/Tianyu199509/DeskBox) | Виджеты поверх рабочего стола Windows: папки, буфер обмена, задачи, поиск и погода. | [пост](https://t.me/github_raskopki/131) |
 | [TranslucentTB](https://github.com/TranslucentTB/TranslucentTB) | Делает панель задач Windows 10 и 11 прозрачной или полупрозрачной. | [пост](https://t.me/github_raskopki/100) |
+| [zenlink](https://github.com/zenvyzenshiro/zenlink) | Транслирует экран iPhone, iPad и Android на Windows с управлением мышью и клавиатурой. | [пост](https://t.me/github_raskopki/173) |
 
 ## ИИ и агенты
 
