@@ -8,7 +8,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 
 - [Windows & Desktop](#windows--desktop) (28)
 - [AI & Agents](#ai--agents) (25)
-- [Video, Audio & Graphics](#video-audio--graphics) (29)
+- [Video, Audio & Graphics](#video-audio--graphics) (30)
 - [Games & Emulators](#games--emulators) (10)
 - [Files & System](#files--system) (14)
 - [Network, Privacy & Downloads](#network-privacy--downloads) (16)
@@ -82,6 +82,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 
 | App | Description | Post |
 |---|---|---|
+| [hex](https://github.com/anomalyco/hex) | Local voice dictation for mac, windows and linux | [post](https://t.me/github_raskopki/171) |
 | [OpenMontage](https://github.com/calesthio/OpenMontage) | Agentic video production system: 12 pipelines and 100+ tools for coding agents. | [post](https://t.me/github_raskopki/74) |
 | [Handy](https://github.com/cjpais/Handy) | A free, open source, and extensible speech-to-text application that works completely offline. | [post](https://t.me/github_raskopki/89) |
 | [clipy](https://github.com/clipy-recorder/clipy) | The AI-native screen recorder. | [post](https://t.me/github_raskopki/132) |
