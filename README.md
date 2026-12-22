@@ -10,7 +10,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 - [AI & Agents](#ai--agents) (25)
 - [Video, Audio & Graphics](#video-audio--graphics) (32)
 - [Games & Emulators](#games--emulators) (10)
-- [Files & System](#files--system) (14)
+- [Files & System](#files--system) (15)
 - [Network, Privacy & Downloads](#network-privacy--downloads) (16)
 - [Productivity & Documents](#productivity--documents) (8)
 - [Other](#other) (4)
@@ -148,6 +148,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 | [nectarlink](https://github.com/thtbee/nectarlink) | Links your Android phone and PC: notifications, calls, clipboard, files and screen. | [post](https://t.me/github_raskopki/117) |
 | [dashbeam](https://github.com/tonyantony300/dashbeam) | Peer-to-peer file transfer between devices without a cloud. | [post](https://t.me/github_raskopki/40) |
 | [Mole](https://github.com/tw93/Mole) | 🐹 Open-source Mac and PC cleaner. | [post](https://t.me/github_raskopki/160) |
+| [cleanmytv](https://github.com/wingedpanther/cleanmytv) | Remove ads and bloat from Android TV and Google TV. | [post](https://t.me/github_raskopki/175) |
 | [kensaku](https://github.com/yjid/kensaku) | Local launcher that searches inside documents, code and screenshots. | [post](https://t.me/github_raskopki/72) |
 
 ## Network, Privacy & Downloads
