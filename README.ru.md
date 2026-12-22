@@ -8,7 +8,7 @@
 
 - [Windows и рабочий стол](#windows-и-рабочий-стол) (29)
 - [ИИ и агенты](#ии-и-агенты) (25)
-- [Видео, звук и графика](#видео-звук-и-графика) (31)
+- [Видео, звук и графика](#видео-звук-и-графика) (32)
 - [Игры и эмуляторы](#игры-и-эмуляторы) (10)
 - [Файлы и система](#файлы-и-система) (14)
 - [Сеть, приватность и загрузки](#сеть-приватность-и-загрузки) (16)
@@ -98,6 +98,7 @@
 | [krita](https://github.com/kde/krita) | Программа для цифровой живописи: кисти, слои, анимация и работа с большими холстами. | [пост](https://t.me/github_raskopki/35) |
 | [brag](https://github.com/latent-spaces/brag) | Агентский скилл: превращает готовый проект в короткое видео для запуска с музыкой и текстом. | [пост](https://t.me/github_raskopki/78) |
 | [lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | Набор киношных стилей для роликов, которые собирает ии-агент по описанию. | [пост](https://t.me/github_raskopki/55) |
+| [cinetic](https://github.com/Leonxlnx/cinetic) | Навык motion-дизайна для ИИ-агентов: по брифу делает ролик с графикой и музыкой | [пост](https://t.me/github_raskopki/174) |
 | [Veyra-NRVideo](https://github.com/Likely7/Veyra-NRVideo) | Плеер и захват для Windows 11 с апскейлингом, HDR и генерацией кадров на GPU. | [пост](https://t.me/github_raskopki/109) |
 | [snow-shot](https://github.com/mg-chao/snow-shot) | Скриншоты с прокруткой, разметкой, OCR и запись экрана на Windows и macOS. | [пост](https://t.me/github_raskopki/172) |
 | [lossless-cut](https://github.com/mifi/lossless-cut) | Инструмент для нарезки видео и аудио без перекодирования и потери качества. | [пост](https://t.me/github_raskopki/71) |

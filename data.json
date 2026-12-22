@@ -552,6 +552,14 @@
   "date": "2026-10-26"
  },
  {
+  "repo": "Leonxlnx/cinetic",
+  "category": "media",
+  "desc_ru": "Навык motion-дизайна для ИИ-агентов: по брифу делает ролик с графикой и музыкой",
+  "desc_en": "Cinematic launch films and motion design from code, directed by your coding agent.",
+  "tg_post": "https://t.me/github_raskopki/174",
+  "date": "2026-12-22"
+ },
+ {
   "repo": "Likely7/Veyra-NRVideo",
   "category": "media",
   "desc_ru": "Плеер и захват для Windows 11 с апскейлингом, HDR и генерацией кадров на GPU.",
