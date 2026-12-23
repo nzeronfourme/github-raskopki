@@ -11,7 +11,7 @@
 - [Видео, звук и графика](#видео-звук-и-графика) (32)
 - [Игры и эмуляторы](#игры-и-эмуляторы) (10)
 - [Файлы и система](#файлы-и-система) (15)
-- [Сеть, приватность и загрузки](#сеть-приватность-и-загрузки) (16)
+- [Сеть, приватность и загрузки](#сеть-приватность-и-загрузки) (17)
 - [Продуктивность и документы](#продуктивность-и-документы) (8)
 - [Прочее](#прочее) (4)
 
@@ -169,6 +169,7 @@
 | [yoinks](https://github.com/pablostanley/yoinks) | Качает видео с YouTube, X, Instagram, TikTok и ещё 1800 сайтов из терминала. | [пост](https://t.me/github_raskopki/81) |
 | [sill](https://github.com/Saffsanity/sill) | Показывает окна Mac на iPhone и iPad с управлением пальцем, клавиатурой или Apple Pencil. | [пост](https://t.me/github_raskopki/28) |
 | [sherlock](https://github.com/sherlock-project/sherlock) | Инструмент для поиска аккаунтов по имени пользователя в 400 с лишним соцсетях. | [пост](https://t.me/github_raskopki/92) |
+| [airbridge](https://github.com/ursishant/airbridge) | Передача файлов, папок и буфера обмена между устройствами по локальной сети без облака | [пост](https://t.me/github_raskopki/177) |
 | [Vencord](https://github.com/Vendicated/Vencord) | Модифицированный клиент и загрузчик модов для Discord на TypeScript. | [пост](https://t.me/github_raskopki/84) |
 | [desktop](https://github.com/zen-browser/desktop) | Браузер на Firefox с упором на приватность, спокойный дизайн и гибкую настройку. | [пост](https://t.me/github_raskopki/52) |
 | [freebie-radar](https://github.com/ZiChuanLan/freebie-radar) | Собирает скидки, раздачи и новости с десятков сайтов и шлёт отобранное в Telegram. | [пост](https://t.me/github_raskopki/148) |

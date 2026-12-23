@@ -1000,6 +1000,14 @@
   "date": "2026-11-14"
  },
  {
+  "repo": "ursishant/airbridge",
+  "category": "net",
+  "desc_ru": "Передача файлов, папок и буфера обмена между устройствами по локальной сети без облака",
+  "desc_en": "Open-source AirDrop alternative for Windows, macOS, Android, iOS & Linux.",
+  "tg_post": "https://t.me/github_raskopki/177",
+  "date": "2026-12-23"
+ },
+ {
   "repo": "Vendicated/Vencord",
   "category": "net",
   "desc_ru": "Модифицированный клиент и загрузчик модов для Discord на TypeScript.",

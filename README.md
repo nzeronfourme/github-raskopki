@@ -11,7 +11,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 - [Video, Audio & Graphics](#video-audio--graphics) (32)
 - [Games & Emulators](#games--emulators) (10)
 - [Files & System](#files--system) (15)
-- [Network, Privacy & Downloads](#network-privacy--downloads) (16)
+- [Network, Privacy & Downloads](#network-privacy--downloads) (17)
 - [Productivity & Documents](#productivity--documents) (8)
 - [Other](#other) (4)
 
@@ -169,6 +169,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 | [yoinks](https://github.com/pablostanley/yoinks) | yoink any video from your terminal. no shady ads. | [post](https://t.me/github_raskopki/81) |
 | [sill](https://github.com/Saffsanity/sill) | Shows any Mac window live on iPhone and iPad, with touch and keyboard control. | [post](https://t.me/github_raskopki/28) |
 | [sherlock](https://github.com/sherlock-project/sherlock) | Hunt down social media accounts by username across social networks | [post](https://t.me/github_raskopki/92) |
+| [airbridge](https://github.com/ursishant/airbridge) | Open-source AirDrop alternative for Windows, macOS, Android, iOS & Linux. | [post](https://t.me/github_raskopki/177) |
 | [Vencord](https://github.com/Vendicated/Vencord) | Discord client mod with plugins and themes. | [post](https://t.me/github_raskopki/84) |
 | [desktop](https://github.com/zen-browser/desktop) | Welcome to a calmer internet | [post](https://t.me/github_raskopki/52) |
 | [freebie-radar](https://github.com/ZiChuanLan/freebie-radar) | 白嫖与资讯资源聚合雷达：100+个源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离抽奖/试用/推广 + Telegram 即时推送 | [post](https://t.me/github_raskopki/148) |
