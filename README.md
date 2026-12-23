@@ -7,7 +7,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 ## Contents
 
 - [Windows & Desktop](#windows--desktop) (29)
-- [AI & Agents](#ai--agents) (25)
+- [AI & Agents](#ai--agents) (26)
 - [Video, Audio & Graphics](#video-audio--graphics) (32)
 - [Games & Emulators](#games--emulators) (10)
 - [Files & System](#files--system) (15)
@@ -53,6 +53,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 
 | App | Description | Post |
 |---|---|---|
+| [jcode](https://github.com/1jehuang/jcode) | High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows | [post](https://t.me/github_raskopki/176) |
 | [agent-skills](https://github.com/addyosmani/agent-skills) | Production-grade engineering skills for AI coding agents. | [post](https://t.me/github_raskopki/101) |
 | [learnharness](https://github.com/amosblomqvist/learnharness) | Agent harness for learning difficult things. | [post](https://t.me/github_raskopki/147) |
 | [opencode](https://github.com/anomalyco/opencode) | The open source coding agent. | [post](https://t.me/github_raskopki/44) |

@@ -232,6 +232,14 @@
   "date": "2026-12-21"
  },
  {
+  "repo": "1jehuang/jcode",
+  "category": "ai",
+  "desc_ru": "Терминальный ИИ-агент на Rust для параллельной работы над кодом",
+  "desc_en": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+  "tg_post": "https://t.me/github_raskopki/176",
+  "date": "2026-12-23"
+ },
+ {
   "repo": "addyosmani/agent-skills",
   "category": "ai",
   "desc_ru": "Набор из 25 навыков для ИИ-агентов, которые ведут разработку от постановки задачи до выпуска.",
