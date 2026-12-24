@@ -10,7 +10,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 - [AI & Agents](#ai--agents) (26)
 - [Video, Audio & Graphics](#video-audio--graphics) (32)
 - [Games & Emulators](#games--emulators) (10)
-- [Files & System](#files--system) (15)
+- [Files & System](#files--system) (16)
 - [Network, Privacy & Downloads](#network-privacy--downloads) (17)
 - [Productivity & Documents](#productivity--documents) (8)
 - [Other](#other) (4)
@@ -145,6 +145,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 | [Arke](https://github.com/Koimsurai/Arke) | A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI. | [post](https://t.me/github_raskopki/150) |
 | [roomy](https://github.com/krezio/roomy) | Shows what fills your drive in plain English and cleans the safe junk in one click. | [post](https://t.me/github_raskopki/120) |
 | [localsend](https://github.com/localsend/localsend) | An open-source cross-platform alternative to AirDrop | [post](https://t.me/github_raskopki/48) |
+| [TeleDrive](https://github.com/Mahmud0808/TeleDrive) | Turn a private Telegram channel into your personal cloud drive. | [post](https://t.me/github_raskopki/178) |
 | [czkawka](https://github.com/qarmin/czkawka) | Finds duplicates, empty folders and similar images, with GUI and CLI. | [post](https://t.me/github_raskopki/99) |
 | [nectarlink](https://github.com/thtbee/nectarlink) | Links your Android phone and PC: notifications, calls, clipboard, files and screen. | [post](https://t.me/github_raskopki/117) |
 | [dashbeam](https://github.com/tonyantony300/dashbeam) | Peer-to-peer file transfer between devices without a cloud. | [post](https://t.me/github_raskopki/40) |

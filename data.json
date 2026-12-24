@@ -848,6 +848,14 @@
   "date": "2026-10-24"
  },
  {
+  "repo": "Mahmud0808/TeleDrive",
+  "category": "files",
+  "desc_ru": "Хранилище файлов в приватном канале Telegram с автозагрузкой папок и шифрованием.",
+  "desc_en": "Turn a private Telegram channel into your personal cloud drive.",
+  "tg_post": "https://t.me/github_raskopki/178",
+  "date": "2026-12-24"
+ },
+ {
   "repo": "qarmin/czkawka",
   "category": "files",
   "desc_ru": "Ищет дубликаты, пустые папки и похожие фото: есть интерфейс и версия для командной строки.",
