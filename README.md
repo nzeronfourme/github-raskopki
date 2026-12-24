@@ -6,7 +6,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 
 ## Contents
 
-- [Windows & Desktop](#windows--desktop) (29)
+- [Windows & Desktop](#windows--desktop) (30)
 - [AI & Agents](#ai--agents) (26)
 - [Video, Audio & Graphics](#video-audio--graphics) (32)
 - [Games & Emulators](#games--emulators) (10)
@@ -29,6 +29,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 | [StellarHub](https://github.com/estebanarosemena/StellarHub) | No bloatware, no account, no subscriptions, no payments, no telemetry; free forever. | [post](https://t.me/github_raskopki/161) |
 | [Seelen-UI](https://github.com/eythaann/Seelen-UI) | The Fully Customizable Desktop Environment for Windows 10/11. | [post](https://t.me/github_raskopki/58) |
 | [Flow.Launcher](https://github.com/Flow-Launcher/Flow.Launcher) | :mag: Quick file search & app launcher for Windows with community-made plugins | [post](https://t.me/github_raskopki/61) |
+| [ZeroHook](https://github.com/GS-ZeroHook/ZeroHook) | Keep your games hook-free: blocks overlay DLLs, telemetry and vendor bloat for steadier 1% lows, plus in-game | [post](https://t.me/github_raskopki/179) |
 | [optimizer](https://github.com/hellzerg/optimizer) | The finest Windows Optimizer | [post](https://t.me/github_raskopki/62) |
 | [optimizerDuck](https://github.com/itsfatduck/optimizerDuck) | Free, open-source Windows optimization tool for performance, privacy, and simplicity. | [post](https://t.me/github_raskopki/80) |
 | [kando](https://github.com/kando-menu/kando) | Pie menu for the desktop that fires commands and shortcuts with a mouse gesture. | [post](https://t.me/github_raskopki/59) |

@@ -6,7 +6,7 @@
 
 ## Содержание
 
-- [Windows и рабочий стол](#windows-и-рабочий-стол) (29)
+- [Windows и рабочий стол](#windows-и-рабочий-стол) (30)
 - [ИИ и агенты](#ии-и-агенты) (26)
 - [Видео, звук и графика](#видео-звук-и-графика) (32)
 - [Игры и эмуляторы](#игры-и-эмуляторы) (10)
@@ -29,6 +29,7 @@
 | [StellarHub](https://github.com/estebanarosemena/StellarHub) | Утилита для мониторинга и обслуживания ПК: статистика, обновления, очистка и тесты | [пост](https://t.me/github_raskopki/161) |
 | [Seelen-UI](https://github.com/eythaann/Seelen-UI) | Заменяет рабочее окружение Windows на собственное: панель задач, меню Пуск и виджеты. | [пост](https://t.me/github_raskopki/58) |
 | [Flow.Launcher](https://github.com/Flow-Launcher/Flow.Launcher) | Быстрый поиск файлов и запуск приложений для Windows с плагинами от сообщества. | [пост](https://t.me/github_raskopki/61) |
+| [ZeroHook](https://github.com/GS-ZeroHook/ZeroHook) | Блокирует оверлеи, телеметрию и фоновые службы в играх, проверяет FPS и задержки. | [пост](https://t.me/github_raskopki/179) |
 | [optimizer](https://github.com/hellzerg/optimizer) | Настраивает Windows с упором на приватность и безопасность после чистой установки. | [пост](https://t.me/github_raskopki/62) |
 | [optimizerDuck](https://github.com/itsfatduck/optimizerDuck) | Инструмент для настройки Windows с упором на скорость, приватность и простоту. | [пост](https://t.me/github_raskopki/80) |
 | [kando](https://github.com/kando-menu/kando) | Круговое меню для рабочего стола: команды и инструменты по жесту мыши. | [пост](https://t.me/github_raskopki/59) |

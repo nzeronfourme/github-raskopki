@@ -80,6 +80,14 @@
   "date": "2026-10-29"
  },
  {
+  "repo": "GS-ZeroHook/ZeroHook",
+  "category": "windows",
+  "desc_ru": "Блокирует оверлеи, телеметрию и фоновые службы в играх, проверяет FPS и задержки.",
+  "desc_en": "Keep your games hook-free: blocks overlay DLLs, telemetry and vendor bloat for steadier 1% lows, plus in-game",
+  "tg_post": "https://t.me/github_raskopki/179",
+  "date": "2026-12-24"
+ },
+ {
   "repo": "hellzerg/optimizer",
   "category": "windows",
   "desc_ru": "Настраивает Windows с упором на приватность и безопасность после чистой установки.",
