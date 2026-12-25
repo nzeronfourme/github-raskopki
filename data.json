@@ -400,6 +400,14 @@
   "date": "2026-11-04"
  },
  {
+  "repo": "Thysrael/Horizon",
+  "category": "ai",
+  "desc_ru": "Инструмент для ежедневной сводки новостей из RSS, Reddit и Telegram с отбором через ИИ.",
+  "desc_en": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+  "tg_post": "https://t.me/github_raskopki/180",
+  "date": "2026-12-25"
+ },
+ {
   "repo": "unslothai/unsloth",
   "category": "ai",
   "desc_ru": "Запуск и дообучение нейросетей на своём компьютере без облака.",

@@ -7,7 +7,7 @@
 ## Содержание
 
 - [Windows и рабочий стол](#windows-и-рабочий-стол) (30)
-- [ИИ и агенты](#ии-и-агенты) (26)
+- [ИИ и агенты](#ии-и-агенты) (27)
 - [Видео, звук и графика](#видео-звук-и-графика) (32)
 - [Игры и эмуляторы](#игры-и-эмуляторы) (10)
 - [Файлы и система](#файлы-и-система) (16)
@@ -74,6 +74,7 @@
 | [ruflo](https://github.com/ruvnet/ruflo) | Надстройка для Claude Code и Codex: инструменты, память, циклы и контроль для агентов. | [пост](https://t.me/github_raskopki/36) |
 | [opensky](https://github.com/saadkamal/opensky) | ИИ-агент для управления рабочим столом голосом или текстом на macOS, Windows и Linux | [пост](https://t.me/github_raskopki/163) |
 | [craft-anything](https://github.com/storytold/craft-anything) | Инструмент для разбора сайтов, приложений и игр и сборки собственных версий с помощью ИИ. | [пост](https://t.me/github_raskopki/73) |
+| [Horizon](https://github.com/Thysrael/Horizon) | Инструмент для ежедневной сводки новостей из RSS, Reddit и Telegram с отбором через ИИ. | [пост](https://t.me/github_raskopki/180) |
 | [unsloth](https://github.com/unslothai/unsloth) | Запуск и дообучение нейросетей на своём компьютере без облака. | [пост](https://t.me/github_raskopki/146) |
 | [Luna-Translator](https://github.com/VUILabsAI/Luna-Translator) | Перевод речи в реальном времени: субтитры и озвучка на другом языке. | [пост](https://t.me/github_raskopki/162) |
 | [freefall](https://github.com/walidboulanouar/freefall) | Голосовой агент управляет компьютером: видит экран, кликает и печатает в приложениях. | [пост](https://t.me/github_raskopki/165) |
