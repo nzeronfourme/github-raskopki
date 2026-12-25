@@ -344,6 +344,14 @@
   "date": "2026-10-20"
  },
  {
+  "repo": "lymvista/DeskDive",
+  "category": "ai",
+  "desc_ru": "Даёт ИИ-моделям доступ к экрану, мыши и клавиатуре с локальным подтверждением действий.",
+  "desc_en": "Native Rust alternative to OpenAI Skydive (~14-17 MB) for Linux, macOS & Windows.",
+  "tg_post": "https://t.me/github_raskopki/181",
+  "date": "2026-12-25"
+ },
+ {
   "repo": "morluto/rea",
   "category": "ai",
   "desc_ru": "Связка кодового агента с инструментами реверс-инжиниринга бинарников и приложений.",

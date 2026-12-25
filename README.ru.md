@@ -7,7 +7,7 @@
 ## Содержание
 
 - [Windows и рабочий стол](#windows-и-рабочий-стол) (30)
-- [ИИ и агенты](#ии-и-агенты) (27)
+- [ИИ и агенты](#ии-и-агенты) (28)
 - [Видео, звук и графика](#видео-звук-и-графика) (32)
 - [Игры и эмуляторы](#игры-и-эмуляторы) (10)
 - [Файлы и система](#файлы-и-система) (16)
@@ -67,6 +67,7 @@
 | [unslop](https://github.com/heydamir/unslop) | Навык для кодинг-агентов: переделывает сгенерированные ИИ интерфейсы по правилам дизайна. | [пост](https://t.me/github_raskopki/152) |
 | [poki](https://github.com/JosssphZhou/poki) | Агент выполняет задачи в приложениях iPhone: читает экран, нажимает и печатает за вас. | [пост](https://t.me/github_raskopki/142) |
 | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | Набор из 177 научных навыков для ИИ-агентов. | [пост](https://t.me/github_raskopki/39) |
+| [DeskDive](https://github.com/lymvista/DeskDive) | Даёт ИИ-моделям доступ к экрану, мыши и клавиатуре с локальным подтверждением действий. | [пост](https://t.me/github_raskopki/181) |
 | [rea](https://github.com/morluto/rea) | Связка кодового агента с инструментами реверс-инжиниринга бинарников и приложений. | [пост](https://t.me/github_raskopki/33) |
 | [last30days-skill](https://github.com/mvanhorn/last30days-skill) | Навык для ИИ-агентов: ищет свежие публикации по теме в Reddit, X, YouTube и Hacker News. | [пост](https://t.me/github_raskopki/106) |
 | [open-artifacts](https://github.com/openartifactsai/open-artifacts) | Плагин для ИИ-агентов: делает редактируемые слайды, таблицы, доски и документы. | [пост](https://t.me/github_raskopki/159) |

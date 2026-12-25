@@ -7,7 +7,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 ## Contents
 
 - [Windows & Desktop](#windows--desktop) (30)
-- [AI & Agents](#ai--agents) (27)
+- [AI & Agents](#ai--agents) (28)
 - [Video, Audio & Graphics](#video-audio--graphics) (32)
 - [Games & Emulators](#games--emulators) (10)
 - [Files & System](#files--system) (16)
@@ -67,6 +67,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 | [unslop](https://github.com/heydamir/unslop) | A Claude skill that turns vibecoded, AI-looking UI into a designed interface | [post](https://t.me/github_raskopki/152) |
 | [poki](https://github.com/JosssphZhou/poki) | Poki uses your iPhone like you do. | [post](https://t.me/github_raskopki/142) |
 | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 177 scientific skills that turn any AI agent into an AI scientist. | [post](https://t.me/github_raskopki/39) |
+| [DeskDive](https://github.com/lymvista/DeskDive) | Native Rust alternative to OpenAI Skydive (~14-17 MB) for Linux, macOS & Windows. | [post](https://t.me/github_raskopki/181) |
 | [rea](https://github.com/morluto/rea) | Reverse engineer anything with agents, from app behavior down to native binaries. | [post](https://t.me/github_raskopki/33) |
 | [last30days-skill](https://github.com/mvanhorn/last30days-skill) | Agent skill that researches a topic across Reddit, X, YouTube, HN and the web. | [post](https://t.me/github_raskopki/106) |
 | [open-artifacts](https://github.com/openartifactsai/open-artifacts) | Open, agent- and model-agnostic artifacts, all saved locally as plain files | [post](https://t.me/github_raskopki/159) |
