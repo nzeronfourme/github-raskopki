@@ -1,5 +1,13 @@
 [
  {
+  "repo": "aliumutidiz/frame-rust",
+  "category": "windows",
+  "desc_ru": "Живые обои для Windows: сцены Wallpaper Engine, видео, Live2D, веб-страницы и приложения.",
+  "desc_en": "Lightweight Windows 10/11 live wallpaper engine in Rust",
+  "tg_post": "https://t.me/github_raskopki/183",
+  "date": "2026-12-26"
+ },
+ {
   "repo": "Arman715/pulse-pc",
   "category": "windows",
   "desc_ru": "Программа для Windows: после игровой сессии объясняет, что ограничивало FPS и откуда рывки.",

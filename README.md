@@ -6,7 +6,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 
 ## Contents
 
-- [Windows & Desktop](#windows--desktop) (30)
+- [Windows & Desktop](#windows--desktop) (31)
 - [AI & Agents](#ai--agents) (28)
 - [Video, Audio & Graphics](#video-audio--graphics) (33)
 - [Games & Emulators](#games--emulators) (10)
@@ -19,6 +19,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 
 | App | Description | Post |
 |---|---|---|
+| [frame-rust](https://github.com/aliumutidiz/frame-rust) | Lightweight Windows 10/11 live wallpaper engine in Rust | [post](https://t.me/github_raskopki/183) |
 | [pulse-pc](https://github.com/Arman715/pulse-pc) | Tune and monitor your gaming PC on Windows: what limits FPS and how to fix it. | [post](https://t.me/github_raskopki/110) |
 | [Atlas](https://github.com/Atlas-OS/Atlas) | An open and lightweight modification to Windows, designed to optimise performance, privacy and usability. | [post](https://t.me/github_raskopki/70) |
 | [nabyscape](https://github.com/BillyNabil/nabyscape) | A customizable Windows desktop island for music, focus, live lyrics and your own AI companion. | [post](https://t.me/github_raskopki/97) |

@@ -6,7 +6,7 @@
 
 ## Содержание
 
-- [Windows и рабочий стол](#windows-и-рабочий-стол) (30)
+- [Windows и рабочий стол](#windows-и-рабочий-стол) (31)
 - [ИИ и агенты](#ии-и-агенты) (28)
 - [Видео, звук и графика](#видео-звук-и-графика) (33)
 - [Игры и эмуляторы](#игры-и-эмуляторы) (10)
@@ -19,6 +19,7 @@
 
 | Приложение | Описание | Пост |
 |---|---|---|
+| [frame-rust](https://github.com/aliumutidiz/frame-rust) | Живые обои для Windows: сцены Wallpaper Engine, видео, Live2D, веб-страницы и приложения. | [пост](https://t.me/github_raskopki/183) |
 | [pulse-pc](https://github.com/Arman715/pulse-pc) | Программа для Windows: после игровой сессии объясняет, что ограничивало FPS и откуда рывки. | [пост](https://t.me/github_raskopki/110) |
 | [Atlas](https://github.com/Atlas-OS/Atlas) | Модификация Windows, которая вырезает телеметрию и урезает сбор данных через групповые политики. | [пост](https://t.me/github_raskopki/70) |
 | [nabyscape](https://github.com/BillyNabil/nabyscape) | Панель для музыки, фокуса и заметок на Windows с ИИ-собеседником Naby. | [пост](https://t.me/github_raskopki/97) |
