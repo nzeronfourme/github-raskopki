@@ -536,6 +536,14 @@
   "date": "2026-11-13"
  },
  {
+  "repo": "Harrison-Yuan/Voxril",
+  "category": "media",
+  "desc_ru": "Локальная программа для каверов: разделение вокала, смена голоса и живое пение.",
+  "desc_en": "Offline AI voice changer & cover generator for macOS/Windows.",
+  "tg_post": "https://t.me/github_raskopki/182",
+  "date": "2026-12-26"
+ },
+ {
   "repo": "harry0703/MoneyPrinterTurbo",
   "category": "media",
   "desc_ru": "Собирает короткие видео из темы: сценарий, кадры, озвучка, субтитры и монтаж.",

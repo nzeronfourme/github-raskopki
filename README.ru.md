@@ -8,7 +8,7 @@
 
 - [Windows и рабочий стол](#windows-и-рабочий-стол) (30)
 - [ИИ и агенты](#ии-и-агенты) (28)
-- [Видео, звук и графика](#видео-звук-и-графика) (32)
+- [Видео, звук и графика](#видео-звук-и-графика) (33)
 - [Игры и эмуляторы](#игры-и-эмуляторы) (10)
 - [Файлы и система](#файлы-и-система) (16)
 - [Сеть, приватность и загрузки](#сеть-приватность-и-загрузки) (17)
@@ -96,6 +96,7 @@
 | [openscreen](https://github.com/getopenscreen/openscreen) | Записывает окно или весь экран с микрофоном и системным звуком для демо и обучающих видео. | [пост](https://t.me/github_raskopki/95) |
 | [thesvg](https://github.com/glincker/thesvg) | Каталог фирменных логотипов, иконок и флагов в SVG для дизайна и разработки | [пост](https://t.me/github_raskopki/166) |
 | [Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) | Программа меняет лицо в реальном времени на видео и в прямом эфире по одному фото. | [пост](https://t.me/github_raskopki/91) |
+| [Voxril](https://github.com/Harrison-Yuan/Voxril) | Локальная программа для каверов: разделение вокала, смена голоса и живое пение. | [пост](https://t.me/github_raskopki/182) |
 | [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | Собирает короткие видео из темы: сценарий, кадры, озвучка, субтитры и монтаж. | [пост](https://t.me/github_raskopki/134) |
 | [peakcut](https://github.com/haziqahmedqasmi/peakcut) | Нарезает длинные видео и стримы в вертикальные клипы с пословными субтитрами. | [пост](https://t.me/github_raskopki/121) |
 | [hypit](https://github.com/hypit-ai/hypit) | Собирает видео силами ИИ-агента: клонирует ролик и меняет ведущего, хук или товар. | [пост](https://t.me/github_raskopki/136) |

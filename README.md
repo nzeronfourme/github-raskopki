@@ -8,7 +8,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 
 - [Windows & Desktop](#windows--desktop) (30)
 - [AI & Agents](#ai--agents) (28)
-- [Video, Audio & Graphics](#video-audio--graphics) (32)
+- [Video, Audio & Graphics](#video-audio--graphics) (33)
 - [Games & Emulators](#games--emulators) (10)
 - [Files & System](#files--system) (16)
 - [Network, Privacy & Downloads](#network-privacy--downloads) (17)
@@ -96,6 +96,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 | [openscreen](https://github.com/getopenscreen/openscreen) | Records your screen into polished demo videos, GPU-accelerated and watermark-free. | [post](https://t.me/github_raskopki/95) |
 | [thesvg](https://github.com/glincker/thesvg) | The open SVG brand library: 8,100+ brand logos and cloud icons (AWS, Azure, GCP) as official SVG. | [post](https://t.me/github_raskopki/166) |
 | [Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) | real time face swap and one-click video deepfake with only a single image | [post](https://t.me/github_raskopki/91) |
+| [Voxril](https://github.com/Harrison-Yuan/Voxril) | Offline AI voice changer & cover generator for macOS/Windows. | [post](https://t.me/github_raskopki/182) |
 | [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | 利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI | [post](https://t.me/github_raskopki/134) |
 | [peakcut](https://github.com/haziqahmedqasmi/peakcut) | AI clipping for long videos and live streams. Self-hosted, bring your own AI key. | [post](https://t.me/github_raskopki/121) |
 | [hypit](https://github.com/hypit-ai/hypit) | Clone any viral video with AI agents. | [post](https://t.me/github_raskopki/136) |
