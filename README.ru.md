@@ -12,7 +12,7 @@
 - [Игры и эмуляторы](#игры-и-эмуляторы) (10)
 - [Файлы и система](#файлы-и-система) (16)
 - [Сеть, приватность и загрузки](#сеть-приватность-и-загрузки) (17)
-- [Продуктивность и документы](#продуктивность-и-документы) (8)
+- [Продуктивность и документы](#продуктивность-и-документы) (9)
 - [Прочее](#прочее) (4)
 
 ## Windows и рабочий стол
@@ -190,6 +190,7 @@
 | [normcap](https://github.com/dynobo/normcap) | Распознаёт текст с выбранной области экрана, чтобы скопировать его без перепечатывания. | [пост](https://t.me/github_raskopki/122) |
 | [excalidraw](https://github.com/excalidraw/excalidraw) | Бесконечная доска для рисования диаграмм от руки со стрелками и экспортом в PNG и SVG. | [пост](https://t.me/github_raskopki/123) |
 | [genoffice](https://github.com/genspark-ai/genoffice) | Офисный пакет с ИИ-агентом для работы с документами, таблицами и презентациями. | [пост](https://t.me/github_raskopki/164) |
+| [everything](https://github.com/HeyPuter/everything) | Набор из 52 бесплатных приложений в одном репозитории вместо платных программ. | [пост](https://t.me/github_raskopki/185) |
 | [ppt-master](https://github.com/hugohe3/ppt-master) | Собирает редактируемый PPTX из PDF, DOCX и веб-страниц для доработки в PowerPoint. | [пост](https://t.me/github_raskopki/46) |
 | [pot-desktop](https://github.com/pot-app/pot-desktop) | Переводит выделенный текст и распознаёт надписи на скриншотах на Windows, macOS и Linux. | [пост](https://t.me/github_raskopki/94) |
 | [MROffice](https://github.com/XinaTian/MROffice) | Редакторы документов, таблиц, презентаций и PDF с ИИ, который правит файл на месте. | [пост](https://t.me/github_raskopki/125) |
