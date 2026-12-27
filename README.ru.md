@@ -6,7 +6,7 @@
 
 ## Содержание
 
-- [Windows и рабочий стол](#windows-и-рабочий-стол) (31)
+- [Windows и рабочий стол](#windows-и-рабочий-стол) (32)
 - [ИИ и агенты](#ии-и-агенты) (28)
 - [Видео, звук и графика](#видео-звук-и-графика) (33)
 - [Игры и эмуляторы](#игры-и-эмуляторы) (10)
@@ -47,6 +47,7 @@
 | [ResChanger](https://github.com/skretny/ResChanger) | Портативная утилита для Windows 10 и 11: переключает разрешение и частоту обновления по хоткею. | [пост](https://t.me/github_raskopki/104) |
 | [EverythingToolbar](https://github.com/srwi/EverythingToolbar) | Встраивает поиск по файлам на движке Everything прямо в панель задач Windows. | [пост](https://t.me/github_raskopki/45) |
 | [Sucrose](https://github.com/Taiizor/Sucrose) | Инструмент для живых обоев рабочего стола из гифок, видео и веб-страниц. | [пост](https://t.me/github_raskopki/83) |
+| [TBOK-Win11Optimizer](https://github.com/TheBeardofKnowledge/TBOK-Win11Optimizer) | Скрипт настройки и очистки Windows 10 и 11 для ПК и управляемых рабочих станций | [пост](https://t.me/github_raskopki/184) |
 | [DeskBox](https://github.com/Tianyu199509/DeskBox) | Виджеты поверх рабочего стола Windows: папки, буфер обмена, задачи, поиск и погода. | [пост](https://t.me/github_raskopki/131) |
 | [TranslucentTB](https://github.com/TranslucentTB/TranslucentTB) | Делает панель задач Windows 10 и 11 прозрачной или полупрозрачной. | [пост](https://t.me/github_raskopki/100) |
 | [zenlink](https://github.com/zenvyzenshiro/zenlink) | Транслирует экран iPhone, iPad и Android на Windows с управлением мышью и клавиатурой. | [пост](https://t.me/github_raskopki/173) |

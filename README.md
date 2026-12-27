@@ -6,7 +6,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 
 ## Contents
 
-- [Windows & Desktop](#windows--desktop) (31)
+- [Windows & Desktop](#windows--desktop) (32)
 - [AI & Agents](#ai--agents) (28)
 - [Video, Audio & Graphics](#video-audio--graphics) (33)
 - [Games & Emulators](#games--emulators) (10)
@@ -47,6 +47,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 | [ResChanger](https://github.com/skretny/ResChanger) | Portable hotkey resolution switcher for Windows, made for CS2 and Deadlock players. | [post](https://t.me/github_raskopki/104) |
 | [EverythingToolbar](https://github.com/srwi/EverythingToolbar) | Everything integration for the Windows taskbar. | [post](https://t.me/github_raskopki/45) |
 | [Sucrose](https://github.com/Taiizor/Sucrose) | Wallpaper engine with interactive wallpapers: GIF, video and web pages. | [post](https://t.me/github_raskopki/83) |
+| [TBOK-Win11Optimizer](https://github.com/TheBeardofKnowledge/TBOK-Win11Optimizer) | Windows 11 Optimizer that's also safe for business use. | [post](https://t.me/github_raskopki/184) |
 | [DeskBox](https://github.com/Tianyu199509/DeskBox) | A free, open-source Windows desktop organizer with native-feeling WinUI 3 widgets. | [post](https://t.me/github_raskopki/131) |
 | [TranslucentTB](https://github.com/TranslucentTB/TranslucentTB) | A lightweight utility that makes the Windows taskbar translucent/transparent. | [post](https://t.me/github_raskopki/100) |
 | [zenlink](https://github.com/zenvyzenshiro/zenlink) | ZenLink — Native iPhone, iPad & Android screen mirroring for Windows. | [post](https://t.me/github_raskopki/173) |

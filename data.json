@@ -224,6 +224,14 @@
   "date": "2026-11-09"
  },
  {
+  "repo": "TheBeardofKnowledge/TBOK-Win11Optimizer",
+  "category": "windows",
+  "desc_ru": "Скрипт настройки и очистки Windows 10 и 11 для ПК и управляемых рабочих станций",
+  "desc_en": "Windows 11 Optimizer that's also safe for business use.",
+  "tg_post": "https://t.me/github_raskopki/184",
+  "date": "2026-12-27"
+ },
+ {
   "repo": "Tianyu199509/DeskBox",
   "category": "windows",
   "desc_ru": "Виджеты поверх рабочего стола Windows: папки, буфер обмена, задачи, поиск и погода.",
