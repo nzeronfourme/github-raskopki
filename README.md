@@ -7,7 +7,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 ## Contents
 
 - [Windows & Desktop](#windows--desktop) (32)
-- [AI & Agents](#ai--agents) (29)
+- [AI & Agents](#ai--agents) (30)
 - [Video, Audio & Graphics](#video-audio--graphics) (33)
 - [Games & Emulators](#games--emulators) (10)
 - [Files & System](#files--system) (16)
@@ -61,6 +61,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 | [learnharness](https://github.com/amosblomqvist/learnharness) | Agent harness for learning difficult things. | [post](https://t.me/github_raskopki/147) |
 | [opencode](https://github.com/anomalyco/opencode) | The open source coding agent. | [post](https://t.me/github_raskopki/44) |
 | [knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) | Plugins for knowledge workers to use in Claude Cowork. | [post](https://t.me/github_raskopki/57) |
+| [forge-neo-remi](https://github.com/beautifulrem/forge-neo-remi) | A faster, Gradio-free AI image workbench built on Forge Neo with broader model support. | [post](https://t.me/github_raskopki/187) |
 | [security-audit-skill](https://github.com/cloudflare/security-audit-skill) | Coding-agent skill for multi-phase security audits with verified findings. | [post](https://t.me/github_raskopki/86) |
 | [Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) | Turns Claude Code into a game studio: 49 agents, 75 workflow skills, one coordinator. | [post](https://t.me/github_raskopki/65) |
 | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | Claude Code skill bundle for bug hunting: 84 skills, 681 HackerOne reports. | [post](https://t.me/github_raskopki/115) |

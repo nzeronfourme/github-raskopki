@@ -7,7 +7,7 @@
 ## Содержание
 
 - [Windows и рабочий стол](#windows-и-рабочий-стол) (32)
-- [ИИ и агенты](#ии-и-агенты) (29)
+- [ИИ и агенты](#ии-и-агенты) (30)
 - [Видео, звук и графика](#видео-звук-и-графика) (33)
 - [Игры и эмуляторы](#игры-и-эмуляторы) (10)
 - [Файлы и система](#файлы-и-система) (16)
@@ -61,6 +61,7 @@
 | [learnharness](https://github.com/amosblomqvist/learnharness) | ИИ-агент ведёт обучение шагами от текущего уровня до цели и сохраняет знания в графе. | [пост](https://t.me/github_raskopki/147) |
 | [opencode](https://github.com/anomalyco/opencode) | Открытый ИИ-агент для программирования: живёт в терминале, пишет и разбирает код. | [пост](https://t.me/github_raskopki/44) |
 | [knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) | Набор из 11 плагинов, которые превращают Claude в специалиста под роль, команду и компанию. | [пост](https://t.me/github_raskopki/57) |
+| [forge-neo-remi](https://github.com/beautifulrem/forge-neo-remi) | Веб-интерфейс для локальной генерации изображений моделями Stable Diffusion, FLUX и Anima | [пост](https://t.me/github_raskopki/187) |
 | [security-audit-skill](https://github.com/cloudflare/security-audit-skill) | Превращает coding-агента в аудитора безопасности и ведет проверку в шесть фаз. | [пост](https://t.me/github_raskopki/86) |
 | [Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) | Превращает сеанс Claude Code в студию разработки игр с иерархией настоящей команды. | [пост](https://t.me/github_raskopki/65) |
 | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | Навыки для Claude Code: 84 навыка, 15 слэш-команд и 681 разобранный отчёт HackerOne. | [пост](https://t.me/github_raskopki/115) |

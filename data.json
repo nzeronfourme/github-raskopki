@@ -296,6 +296,14 @@
   "date": "2026-10-27"
  },
  {
+  "repo": "beautifulrem/forge-neo-remi",
+  "category": "ai",
+  "desc_ru": "Веб-интерфейс для локальной генерации изображений моделями Stable Diffusion, FLUX и Anima",
+  "desc_en": "A faster, Gradio-free AI image workbench built on Forge Neo with broader model support.",
+  "tg_post": "https://t.me/github_raskopki/187",
+  "date": "2026-12-28"
+ },
+ {
   "repo": "cloudflare/security-audit-skill",
   "category": "ai",
   "desc_ru": "Превращает coding-агента в аудитора безопасности и ведет проверку в шесть фаз.",
