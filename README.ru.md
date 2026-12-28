@@ -7,7 +7,7 @@
 ## Содержание
 
 - [Windows и рабочий стол](#windows-и-рабочий-стол) (32)
-- [ИИ и агенты](#ии-и-агенты) (28)
+- [ИИ и агенты](#ии-и-агенты) (29)
 - [Видео, звук и графика](#видео-звук-и-графика) (33)
 - [Игры и эмуляторы](#игры-и-эмуляторы) (10)
 - [Файлы и система](#файлы-и-система) (16)
@@ -64,6 +64,7 @@
 | [security-audit-skill](https://github.com/cloudflare/security-audit-skill) | Превращает coding-агента в аудитора безопасности и ведет проверку в шесть фаз. | [пост](https://t.me/github_raskopki/86) |
 | [Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) | Превращает сеанс Claude Code в студию разработки игр с иерархией настоящей команды. | [пост](https://t.me/github_raskopki/65) |
 | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | Навыки для Claude Code: 84 навыка, 15 слэш-команд и 681 разобранный отчёт HackerOne. | [пост](https://t.me/github_raskopki/115) |
+| [jarvis](https://github.com/EricTechPro/jarvis) | Голосовой ассистент для рабочего стола: видит экран, рисует, кликает и читает заметки. | [пост](https://t.me/github_raskopki/186) |
 | [rust-anything](https://github.com/erkamyaman/rust-anything) | Переписывает приложение на Rust по частям, сверяя каждый кусок с записью поведения оригинала. | [пост](https://t.me/github_raskopki/112) |
 | [elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | Плагин для Claude Code и Codex, который помогает проектировать софт вместе с ИИ-агентами. | [пост](https://t.me/github_raskopki/88) |
 | [unslop](https://github.com/heydamir/unslop) | Навык для кодинг-агентов: переделывает сгенерированные ИИ интерфейсы по правилам дизайна. | [пост](https://t.me/github_raskopki/152) |

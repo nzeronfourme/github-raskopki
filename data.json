@@ -320,6 +320,14 @@
   "date": "2026-11-24"
  },
  {
+  "repo": "EricTechPro/jarvis",
+  "category": "ai",
+  "desc_ru": "Голосовой ассистент для рабочего стола: видит экран, рисует, кликает и читает заметки.",
+  "desc_en": "Talk to your computer like Jarvis.",
+  "tg_post": "https://t.me/github_raskopki/186",
+  "date": "2026-12-28"
+ },
+ {
   "repo": "erkamyaman/rust-anything",
   "category": "ai",
   "desc_ru": "Переписывает приложение на Rust по частям, сверяя каждый кусок с записью поведения оригинала.",

@@ -7,7 +7,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 ## Contents
 
 - [Windows & Desktop](#windows--desktop) (32)
-- [AI & Agents](#ai--agents) (28)
+- [AI & Agents](#ai--agents) (29)
 - [Video, Audio & Graphics](#video-audio--graphics) (33)
 - [Games & Emulators](#games--emulators) (10)
 - [Files & System](#files--system) (16)
@@ -64,6 +64,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 | [security-audit-skill](https://github.com/cloudflare/security-audit-skill) | Coding-agent skill for multi-phase security audits with verified findings. | [post](https://t.me/github_raskopki/86) |
 | [Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) | Turns Claude Code into a game studio: 49 agents, 75 workflow skills, one coordinator. | [post](https://t.me/github_raskopki/65) |
 | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | Claude Code skill bundle for bug hunting: 84 skills, 681 HackerOne reports. | [post](https://t.me/github_raskopki/115) |
+| [jarvis](https://github.com/EricTechPro/jarvis) | Talk to your computer like Jarvis. | [post](https://t.me/github_raskopki/186) |
 | [rust-anything](https://github.com/erkamyaman/rust-anything) | Rewrites an app in Rust piece by piece, checked against the original's recorded behavior. | [post](https://t.me/github_raskopki/112) |
 | [elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | Open-source plugin for designing and reviewing software with agents | [post](https://t.me/github_raskopki/88) |
 | [unslop](https://github.com/heydamir/unslop) | A Claude skill that turns vibecoded, AI-looking UI into a designed interface | [post](https://t.me/github_raskopki/152) |
