@@ -760,6 +760,14 @@
   "date": "2026-12-05"
  },
  {
+  "repo": "atomsprout/vphone-windows",
+  "category": "games",
+  "desc_ru": "Эмулятор iOS для Windows: запускает полноценный виртуальный iPhone в окне на видеокарте.",
+  "desc_en": "Run full iOS as a windowed app on x86-64 Windows",
+  "tg_post": "https://t.me/github_raskopki/188",
+  "date": "2026-12-29"
+ },
+ {
   "repo": "beeradmoore/dlss-swapper",
   "category": "games",
   "desc_ru": "Инструмент для обновления версий DLSS, FSR и XeSS в играх без ожидания патча от разработчиков.",

@@ -9,7 +9,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 - [Windows & Desktop](#windows--desktop) (32)
 - [AI & Agents](#ai--agents) (30)
 - [Video, Audio & Graphics](#video-audio--graphics) (33)
-- [Games & Emulators](#games--emulators) (10)
+- [Games & Emulators](#games--emulators) (11)
 - [Files & System](#files--system) (16)
 - [Network, Privacy & Downloads](#network-privacy--downloads) (17)
 - [Productivity & Documents](#productivity--documents) (9)
@@ -129,6 +129,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 
 | App | Description | Post |
 |---|---|---|
+| [vphone-windows](https://github.com/atomsprout/vphone-windows) | Run full iOS as a windowed app on x86-64 Windows | [post](https://t.me/github_raskopki/188) |
 | [dlss-swapper](https://github.com/beeradmoore/dlss-swapper) | Swaps DLSS, FSR and XeSS DLLs in games to newer versions. | [post](https://t.me/github_raskopki/69) |
 | [AnyPS5](https://github.com/boykopovar/AnyPS5) | Tool for automatic PS5 executables porting to Linux and Windows | [post](https://t.me/github_raskopki/34) |
 | [DroidDeck](https://github.com/Droid-Deck/DroidDeck) | DroidDeck brings the SteamOS experience to Android | [post](https://t.me/github_raskopki/156) |

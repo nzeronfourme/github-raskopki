@@ -9,7 +9,7 @@
 - [Windows и рабочий стол](#windows-и-рабочий-стол) (32)
 - [ИИ и агенты](#ии-и-агенты) (30)
 - [Видео, звук и графика](#видео-звук-и-графика) (33)
-- [Игры и эмуляторы](#игры-и-эмуляторы) (10)
+- [Игры и эмуляторы](#игры-и-эмуляторы) (11)
 - [Файлы и система](#файлы-и-система) (16)
 - [Сеть, приватность и загрузки](#сеть-приватность-и-загрузки) (17)
 - [Продуктивность и документы](#продуктивность-и-документы) (9)
@@ -129,6 +129,7 @@
 
 | Приложение | Описание | Пост |
 |---|---|---|
+| [vphone-windows](https://github.com/atomsprout/vphone-windows) | Эмулятор iOS для Windows: запускает полноценный виртуальный iPhone в окне на видеокарте. | [пост](https://t.me/github_raskopki/188) |
 | [dlss-swapper](https://github.com/beeradmoore/dlss-swapper) | Инструмент для обновления версий DLSS, FSR и XeSS в играх без ожидания патча от разработчиков. | [пост](https://t.me/github_raskopki/69) |
 | [AnyPS5](https://github.com/boykopovar/AnyPS5) | Переносит исполняемые файлы PS5 на Linux и Windows без эмуляции. | [пост](https://t.me/github_raskopki/34) |
 | [DroidDeck](https://github.com/Droid-Deck/DroidDeck) | Переносит SteamOS на Android: игровой режим Steam, Proton и рабочий стол Linux. | [пост](https://t.me/github_raskopki/156) |
