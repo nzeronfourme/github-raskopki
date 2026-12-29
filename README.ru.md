@@ -10,7 +10,7 @@
 - [ИИ и агенты](#ии-и-агенты) (30)
 - [Видео, звук и графика](#видео-звук-и-графика) (33)
 - [Игры и эмуляторы](#игры-и-эмуляторы) (11)
-- [Файлы и система](#файлы-и-система) (16)
+- [Файлы и система](#файлы-и-система) (17)
 - [Сеть, приватность и загрузки](#сеть-приватность-и-загрузки) (17)
 - [Продуктивность и документы](#продуктивность-и-документы) (9)
 - [Прочее](#прочее) (4)
@@ -156,6 +156,7 @@
 | [localsend](https://github.com/localsend/localsend) | Обменивается файлами и сообщениями между устройствами в локальной сети без интернета. | [пост](https://t.me/github_raskopki/48) |
 | [TeleDrive](https://github.com/Mahmud0808/TeleDrive) | Хранилище файлов в приватном канале Telegram с автозагрузкой папок и шифрованием. | [пост](https://t.me/github_raskopki/178) |
 | [czkawka](https://github.com/qarmin/czkawka) | Ищет дубликаты, пустые папки и похожие фото: есть интерфейс и версия для командной строки. | [пост](https://t.me/github_raskopki/99) |
+| [homedroid](https://github.com/sudiptacmd/homedroid) | Превращает старый Android-телефон в домашний сервер с NAS, медиатекой и веб-панелью. | [пост](https://t.me/github_raskopki/189) |
 | [nectarlink](https://github.com/thtbee/nectarlink) | Связывает Android-телефон с ПК: уведомления, звонки, буфер обмена, файлы и экран телефона. | [пост](https://t.me/github_raskopki/117) |
 | [dashbeam](https://github.com/tonyantony300/dashbeam) | Инструмент для передачи файлов между устройствами без облака по пиринговой сети. | [пост](https://t.me/github_raskopki/40) |
 | [Mole](https://github.com/tw93/Mole) | Очищает macOS, Windows и Linux от кешей, лишних файлов и программ. | [пост](https://t.me/github_raskopki/160) |

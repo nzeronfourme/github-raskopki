@@ -10,7 +10,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 - [AI & Agents](#ai--agents) (30)
 - [Video, Audio & Graphics](#video-audio--graphics) (33)
 - [Games & Emulators](#games--emulators) (11)
-- [Files & System](#files--system) (16)
+- [Files & System](#files--system) (17)
 - [Network, Privacy & Downloads](#network-privacy--downloads) (17)
 - [Productivity & Documents](#productivity--documents) (9)
 - [Other](#other) (4)
@@ -156,6 +156,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 | [localsend](https://github.com/localsend/localsend) | An open-source cross-platform alternative to AirDrop | [post](https://t.me/github_raskopki/48) |
 | [TeleDrive](https://github.com/Mahmud0808/TeleDrive) | Turn a private Telegram channel into your personal cloud drive. | [post](https://t.me/github_raskopki/178) |
 | [czkawka](https://github.com/qarmin/czkawka) | Finds duplicates, empty folders and similar images, with GUI and CLI. | [post](https://t.me/github_raskopki/99) |
+| [homedroid](https://github.com/sudiptacmd/homedroid) | Turn an old Android phone into a home server | [post](https://t.me/github_raskopki/189) |
 | [nectarlink](https://github.com/thtbee/nectarlink) | Links your Android phone and PC: notifications, calls, clipboard, files and screen. | [post](https://t.me/github_raskopki/117) |
 | [dashbeam](https://github.com/tonyantony300/dashbeam) | Peer-to-peer file transfer between devices without a cloud. | [post](https://t.me/github_raskopki/40) |
 | [Mole](https://github.com/tw93/Mole) | 🐹 Open-source Mac and PC cleaner. | [post](https://t.me/github_raskopki/160) |

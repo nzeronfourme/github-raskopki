@@ -936,6 +936,14 @@
   "date": "2026-11-17"
  },
  {
+  "repo": "sudiptacmd/homedroid",
+  "category": "files",
+  "desc_ru": "Превращает старый Android-телефон в домашний сервер с NAS, медиатекой и веб-панелью.",
+  "desc_en": "Turn an old Android phone into a home server",
+  "tg_post": "https://t.me/github_raskopki/189",
+  "date": "2026-12-29"
+ },
+ {
   "repo": "thtbee/nectarlink",
   "category": "files",
   "desc_ru": "Связывает Android-телефон с ПК: уведомления, звонки, буфер обмена, файлы и экран телефона.",
