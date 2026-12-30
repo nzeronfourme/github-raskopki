@@ -88,6 +88,14 @@
   "date": "2026-10-29"
  },
  {
+  "repo": "fursonek/smooth",
+  "category": "windows",
+  "desc_ru": "Замена панели задач и меню Пуск Windows 11 на плавающую панель с пилюлей уведомлений.",
+  "desc_en": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+  "tg_post": "https://t.me/github_raskopki/191",
+  "date": "2026-12-30"
+ },
+ {
   "repo": "GS-ZeroHook/ZeroHook",
   "category": "windows",
   "desc_ru": "Блокирует оверлеи, телеметрию и фоновые службы в играх, проверяет FPS и задержки.",
