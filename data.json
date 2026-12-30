@@ -376,6 +376,14 @@
   "date": "2026-10-20"
  },
  {
+  "repo": "KenKaiii/Roamies",
+  "category": "ai",
+  "desc_ru": "ИИ-ассистент на рабочем столе: отвечает на вопросы по экрану, ведёт напоминания.",
+  "desc_en": "Desktop creatures with an AI sidekick that lives on your screen.",
+  "tg_post": "https://t.me/github_raskopki/190",
+  "date": "2026-12-30"
+ },
+ {
   "repo": "lymvista/DeskDive",
   "category": "ai",
   "desc_ru": "Даёт ИИ-моделям доступ к экрану, мыши и клавиатуре с локальным подтверждением действий.",
