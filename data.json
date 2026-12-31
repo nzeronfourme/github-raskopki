@@ -72,6 +72,14 @@
   "date": "2026-12-16"
  },
  {
+  "repo": "everettjf/PocketNT",
+  "category": "windows",
+  "desc_ru": "Среда для запуска программ Windows на Android, Linux и macOS без виртуальной машины.",
+  "desc_en": "Run Windows programs on Android without a virtual machine",
+  "tg_post": "https://t.me/github_raskopki/192",
+  "date": "2026-12-31"
+ },
+ {
   "repo": "eythaann/Seelen-UI",
   "category": "windows",
   "desc_ru": "Заменяет рабочее окружение Windows на собственное: панель задач, меню Пуск и виджеты.",

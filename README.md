@@ -6,7 +6,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 
 ## Contents
 
-- [Windows & Desktop](#windows--desktop) (33)
+- [Windows & Desktop](#windows--desktop) (34)
 - [AI & Agents](#ai--agents) (31)
 - [Video, Audio & Graphics](#video-audio--graphics) (33)
 - [Games & Emulators](#games--emulators) (11)
@@ -28,6 +28,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 | [winutil](https://github.com/ChrisTitusTech/winutil) | Chris Titus Tech's Windows Utility - Install Programs, Tweaks, Fixes, and Updates | [post](https://t.me/github_raskopki/60) |
 | [phonebox](https://github.com/ersinkoc/phonebox) | Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. | [post](https://t.me/github_raskopki/135) |
 | [StellarHub](https://github.com/estebanarosemena/StellarHub) | No bloatware, no account, no subscriptions, no payments, no telemetry; free forever. | [post](https://t.me/github_raskopki/161) |
+| [PocketNT](https://github.com/everettjf/PocketNT) | Run Windows programs on Android without a virtual machine | [post](https://t.me/github_raskopki/192) |
 | [Seelen-UI](https://github.com/eythaann/Seelen-UI) | The Fully Customizable Desktop Environment for Windows 10/11. | [post](https://t.me/github_raskopki/58) |
 | [Flow.Launcher](https://github.com/Flow-Launcher/Flow.Launcher) | :mag: Quick file search & app launcher for Windows with community-made plugins | [post](https://t.me/github_raskopki/61) |
 | [smooth](https://github.com/fursonek/smooth) | A bar, home panel, Start and window switcher for Windows 11, written in Rust | [post](https://t.me/github_raskopki/191) |

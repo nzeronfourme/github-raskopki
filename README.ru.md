@@ -6,7 +6,7 @@
 
 ## Содержание
 
-- [Windows и рабочий стол](#windows-и-рабочий-стол) (33)
+- [Windows и рабочий стол](#windows-и-рабочий-стол) (34)
 - [ИИ и агенты](#ии-и-агенты) (31)
 - [Видео, звук и графика](#видео-звук-и-графика) (33)
 - [Игры и эмуляторы](#игры-и-эмуляторы) (11)
@@ -28,6 +28,7 @@
 | [winutil](https://github.com/ChrisTitusTech/winutil) | Набор скриптов для Windows: установка программ, твики, исправления и обновления. | [пост](https://t.me/github_raskopki/60) |
 | [phonebox](https://github.com/ersinkoc/phonebox) | Старый Android-телефон как панель мониторинга и управления компьютером. | [пост](https://t.me/github_raskopki/135) |
 | [StellarHub](https://github.com/estebanarosemena/StellarHub) | Утилита для мониторинга и обслуживания ПК: статистика, обновления, очистка и тесты | [пост](https://t.me/github_raskopki/161) |
+| [PocketNT](https://github.com/everettjf/PocketNT) | Среда для запуска программ Windows на Android, Linux и macOS без виртуальной машины. | [пост](https://t.me/github_raskopki/192) |
 | [Seelen-UI](https://github.com/eythaann/Seelen-UI) | Заменяет рабочее окружение Windows на собственное: панель задач, меню Пуск и виджеты. | [пост](https://t.me/github_raskopki/58) |
 | [Flow.Launcher](https://github.com/Flow-Launcher/Flow.Launcher) | Быстрый поиск файлов и запуск приложений для Windows с плагинами от сообщества. | [пост](https://t.me/github_raskopki/61) |
 | [smooth](https://github.com/fursonek/smooth) | Замена панели задач и меню Пуск Windows 11 на плавающую панель с пилюлей уведомлений. | [пост](https://t.me/github_raskopki/191) |
