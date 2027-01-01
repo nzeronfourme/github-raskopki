@@ -11,7 +11,7 @@
 - [Видео, звук и графика](#видео-звук-и-графика) (33)
 - [Игры и эмуляторы](#игры-и-эмуляторы) (11)
 - [Файлы и система](#файлы-и-система) (17)
-- [Сеть, приватность и загрузки](#сеть-приватность-и-загрузки) (18)
+- [Сеть, приватность и загрузки](#сеть-приватность-и-загрузки) (19)
 - [Продуктивность и документы](#продуктивность-и-документы) (9)
 - [Прочее](#прочее) (4)
 
@@ -183,6 +183,7 @@
 | [Zephyron](https://github.com/NineUPFLOW/Zephyron) | Сортирует трафик Windows по сайтам и программам: напрямую, через обход блокировок или VPN. | [пост](https://t.me/github_raskopki/105) |
 | [tg-collab](https://github.com/nzeronfourme/tg-collab) | Локальная программа для поиска партнёров в Telegram: подписчики, ранжирование и черновики. | [пост](https://t.me/github_raskopki/114) |
 | [yoinks](https://github.com/pablostanley/yoinks) | Качает видео с YouTube, X, Instagram, TikTok и ещё 1800 сайтов из терминала. | [пост](https://t.me/github_raskopki/81) |
+| [netzapret](https://github.com/RixyPow/netzapret) | Обходит блокировки и замедление сайтов на Windows через обход DPI или VPN-туннель. | [пост](https://t.me/github_raskopki/195) |
 | [sill](https://github.com/Saffsanity/sill) | Показывает окна Mac на iPhone и iPad с управлением пальцем, клавиатурой или Apple Pencil. | [пост](https://t.me/github_raskopki/28) |
 | [sherlock](https://github.com/sherlock-project/sherlock) | Инструмент для поиска аккаунтов по имени пользователя в 400 с лишним соцсетях. | [пост](https://t.me/github_raskopki/92) |
 | [airbridge](https://github.com/ursishant/airbridge) | Передача файлов, папок и буфера обмена между устройствами по локальной сети без облака | [пост](https://t.me/github_raskopki/177) |

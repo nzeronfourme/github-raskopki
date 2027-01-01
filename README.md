@@ -11,7 +11,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 - [Video, Audio & Graphics](#video-audio--graphics) (33)
 - [Games & Emulators](#games--emulators) (11)
 - [Files & System](#files--system) (17)
-- [Network, Privacy & Downloads](#network-privacy--downloads) (18)
+- [Network, Privacy & Downloads](#network-privacy--downloads) (19)
 - [Productivity & Documents](#productivity--documents) (9)
 - [Other](#other) (4)
 
@@ -183,6 +183,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 | [Zephyron](https://github.com/NineUPFLOW/Zephyron) | Traffic router for Windows: bypasses blocks for YouTube, Discord and Telegram, plus its own VPN. | [post](https://t.me/github_raskopki/105) |
 | [tg-collab](https://github.com/nzeronfourme/tg-collab) | Local-first tool for finding Telegram collab partners: discovery, ranking, drafts. | [post](https://t.me/github_raskopki/114) |
 | [yoinks](https://github.com/pablostanley/yoinks) | yoink any video from your terminal. no shady ads. | [post](https://t.me/github_raskopki/81) |
+| [netzapret](https://github.com/RixyPow/netzapret) | Сетевой мультитул для обхода блокировок: гибкая настройка связки запрет + впн для каждого домена. | [post](https://t.me/github_raskopki/195) |
 | [sill](https://github.com/Saffsanity/sill) | Shows any Mac window live on iPhone and iPad, with touch and keyboard control. | [post](https://t.me/github_raskopki/28) |
 | [sherlock](https://github.com/sherlock-project/sherlock) | Hunt down social media accounts by username across social networks | [post](https://t.me/github_raskopki/92) |
 | [airbridge](https://github.com/ursishant/airbridge) | Open-source AirDrop alternative for Windows, macOS, Android, iOS & Linux. | [post](https://t.me/github_raskopki/177) |

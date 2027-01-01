@@ -1112,6 +1112,14 @@
   "date": "2026-11-08"
  },
  {
+  "repo": "RixyPow/netzapret",
+  "category": "net",
+  "desc_ru": "Обходит блокировки и замедление сайтов на Windows через обход DPI или VPN-туннель.",
+  "desc_en": "Сетевой мультитул для обхода блокировок: гибкая настройка связки запрет + впн для каждого домена.",
+  "tg_post": "https://t.me/github_raskopki/195",
+  "date": "2027-01-01"
+ },
+ {
   "repo": "Saffsanity/sill",
   "category": "net",
   "desc_ru": "Показывает окна Mac на iPhone и iPad с управлением пальцем, клавиатурой или Apple Pencil.",
