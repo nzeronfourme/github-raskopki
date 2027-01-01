@@ -272,6 +272,14 @@
   "date": "2026-12-21"
  },
  {
+  "repo": "0x0funky/agent-sprite-forge",
+  "category": "ai",
+  "desc_ru": "Плагин для ИИ-агентов: рисует 2D-графику для игр по запросу и собирает браузерные игры.",
+  "desc_en": "Agent skills that turn a request into 2D game art",
+  "tg_post": "https://t.me/github_raskopki/194",
+  "date": "2027-01-01"
+ },
+ {
   "repo": "1jehuang/jcode",
   "category": "ai",
   "desc_ru": "Терминальный ИИ-агент на Rust для параллельной работы над кодом",
