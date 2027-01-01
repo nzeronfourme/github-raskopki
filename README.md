@@ -11,7 +11,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 - [Video, Audio & Graphics](#video-audio--graphics) (33)
 - [Games & Emulators](#games--emulators) (11)
 - [Files & System](#files--system) (17)
-- [Network, Privacy & Downloads](#network-privacy--downloads) (17)
+- [Network, Privacy & Downloads](#network-privacy--downloads) (18)
 - [Productivity & Documents](#productivity--documents) (9)
 - [Other](#other) (4)
 
@@ -170,6 +170,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 
 | App | Description | Post |
 |---|---|---|
+| [tsubasa](https://github.com/AFK-in-RL/tsubasa) | A UDP tunnel and VPN for bad network paths | [post](https://t.me/github_raskopki/193) |
 | [misterdownloadmanager](https://github.com/anefzaoui/misterdownloadmanager) | misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure | [post](https://t.me/github_raskopki/168) |
 | [AyuGramDesktop](https://github.com/AyuGram/AyuGramDesktop) | Desktop Telegram client with good customization and Ghost mode. | [post](https://t.me/github_raskopki/85) |
 | [uBlock](https://github.com/gorhill/uBlock) | uBlock Origin - An efficient blocker for Chromium and Firefox. Fast and lean. | [post](https://t.me/github_raskopki/93) |
