@@ -6,7 +6,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 
 ## Contents
 
-- [Windows & Desktop](#windows--desktop) (34)
+- [Windows & Desktop](#windows--desktop) (35)
 - [AI & Agents](#ai--agents) (32)
 - [Video, Audio & Graphics](#video-audio--graphics) (34)
 - [Games & Emulators](#games--emulators) (11)
@@ -26,6 +26,7 @@ A catalog of the apps and tools featured in the Telegram channel [@github_raskop
 | [FluentCleaner](https://github.com/builtbybel/FluentCleaner) | FluentCleaner is the transparent, community-powered CCleaner alternative for Windows. | [post](https://t.me/github_raskopki/107) |
 | [OpenRGB](https://github.com/CalcProgrammer1/OpenRGB) | Open source RGB lighting control without manufacturer software. Windows, Linux and macOS. | [post](https://t.me/github_raskopki/64) |
 | [winutil](https://github.com/ChrisTitusTech/winutil) | Chris Titus Tech's Windows Utility - Install Programs, Tweaks, Fixes, and Updates | [post](https://t.me/github_raskopki/60) |
+| [second-seat](https://github.com/cziberpv/second-seat) | Free, open source ASTER alternative for two seats | [post](https://t.me/github_raskopki/197) |
 | [phonebox](https://github.com/ersinkoc/phonebox) | Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. | [post](https://t.me/github_raskopki/135) |
 | [StellarHub](https://github.com/estebanarosemena/StellarHub) | No bloatware, no account, no subscriptions, no payments, no telemetry; free forever. | [post](https://t.me/github_raskopki/161) |
 | [PocketNT](https://github.com/everettjf/PocketNT) | Run Windows programs on Android without a virtual machine | [post](https://t.me/github_raskopki/192) |

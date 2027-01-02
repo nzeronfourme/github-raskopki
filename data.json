@@ -56,6 +56,14 @@
   "date": "2026-10-29"
  },
  {
+  "repo": "cziberpv/second-seat",
+  "category": "windows",
+  "desc_ru": "Второе рабочее место на одном ПК с Windows 11: свои мониторы, клавиатура, мышь и звук.",
+  "desc_en": "Free, open source ASTER alternative for two seats",
+  "tg_post": "https://t.me/github_raskopki/197",
+  "date": "2027-01-02"
+ },
+ {
   "repo": "ersinkoc/phonebox",
   "category": "windows",
   "desc_ru": "Старый Android-телефон как панель мониторинга и управления компьютером.",

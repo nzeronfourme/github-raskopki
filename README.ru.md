@@ -6,7 +6,7 @@
 
 ## Содержание
 
-- [Windows и рабочий стол](#windows-и-рабочий-стол) (34)
+- [Windows и рабочий стол](#windows-и-рабочий-стол) (35)
 - [ИИ и агенты](#ии-и-агенты) (32)
 - [Видео, звук и графика](#видео-звук-и-графика) (34)
 - [Игры и эмуляторы](#игры-и-эмуляторы) (11)
@@ -26,6 +26,7 @@
 | [FluentCleaner](https://github.com/builtbybel/FluentCleaner) | Утилита для очистки Windows от кэша, временных файлов и логов приложений на WinUI 3. | [пост](https://t.me/github_raskopki/107) |
 | [OpenRGB](https://github.com/CalcProgrammer1/OpenRGB) | Управляет RGB-подсветкой компьютера из одного приложения без утилит производителей. | [пост](https://t.me/github_raskopki/64) |
 | [winutil](https://github.com/ChrisTitusTech/winutil) | Набор скриптов для Windows: установка программ, твики, исправления и обновления. | [пост](https://t.me/github_raskopki/60) |
+| [second-seat](https://github.com/cziberpv/second-seat) | Второе рабочее место на одном ПК с Windows 11: свои мониторы, клавиатура, мышь и звук. | [пост](https://t.me/github_raskopki/197) |
 | [phonebox](https://github.com/ersinkoc/phonebox) | Старый Android-телефон как панель мониторинга и управления компьютером. | [пост](https://t.me/github_raskopki/135) |
 | [StellarHub](https://github.com/estebanarosemena/StellarHub) | Утилита для мониторинга и обслуживания ПК: статистика, обновления, очистка и тесты | [пост](https://t.me/github_raskopki/161) |
 | [PocketNT](https://github.com/everettjf/PocketNT) | Среда для запуска программ Windows на Android, Linux и macOS без виртуальной машины. | [пост](https://t.me/github_raskopki/192) |
