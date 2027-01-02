@@ -720,6 +720,14 @@
   "date": "2026-11-28"
  },
  {
+  "repo": "praisesora/inkstudio",
+  "category": "media",
+  "desc_ru": "Программа для рисования, комиксов и анимации с совместной работой на одном холсте.",
+  "desc_en": "A lightweight Clip Studio Paint alternative with real-time multiplayer collaborative drawing.",
+  "tg_post": "https://t.me/github_raskopki/196",
+  "date": "2027-01-02"
+ },
+ {
   "repo": "Red2076-arch/waifu2x-image-upscaler-windows",
   "category": "media",
   "desc_ru": "Увеличивает изображения нейросетью и убирает шум, ускорение через Vulkan на видеокарте.",
